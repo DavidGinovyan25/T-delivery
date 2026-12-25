@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Один заказ, три роли и два подтверждения</title><desc>CF-1–CF-12 из исходного флоу. Стрелка показывает инициатора, справа — результат записи или состояние, доступное участникам.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">07</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    ПУТЬ ЗАКАЗА</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Один заказ, три роли и два подтверждения</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">CF-1–CF-12 из исходного флоу. Стрелка показывает инициатора, справа — результат записи или состояние, доступное участникам.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="94" y="205" width="204" height="44" rx="9" fill="#E6EEF9" stroke="none" stroke-width="1.5"/>
+<text x="196" y="234.35" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#225CAB">Клиент</text>
+<rect x="404" y="205" width="204" height="44" rx="9" fill="#132943" stroke="none" stroke-width="1.5"/>
+<text x="506" y="234.35" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF">Платформа</text>
+<rect x="701" y="205" width="204" height="44" rx="9" fill="#E6EEF9" stroke="none" stroke-width="1.5"/>
+<text x="803" y="234.35" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#225CAB">Ресторан</text>
+<rect x="981" y="205" width="204" height="44" rx="9" fill="#E6EEF9" stroke="none" stroke-width="1.5"/>
+<text x="1083" y="234.35" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#225CAB">Курьер</text>
+<text x="1223" y="233.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#425872">Результат</text>
+<rect x="52" y="258" width="1536" height="42" rx="6" fill="#F3F6FA" stroke="none" stroke-width="1.5"/>
+<line x1="196" y1="256" x2="196" y2="300" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="256" x2="506" y2="300" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="256" x2="803" y2="300" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="256" x2="1083" y2="300" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="283.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-1</text>
+<line x1="196" y1="290" x2="506" y2="290" stroke="#225CAB" stroke-width="2.3" marker-end="url(#a225CAB)"/>
+<text x="351.0" y="279.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Вход, адрес или точка</text>
+<text x="1223" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Рынок, валюта и зона</text>
+<line x1="196" y1="300" x2="196" y2="344" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="300" x2="506" y2="344" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="300" x2="803" y2="344" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="300" x2="1083" y2="344" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="327.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-2</text>
+<line x1="196" y1="334" x2="506" y2="334" stroke="#225CAB" stroke-width="2.3" marker-end="url(#a225CAB)"/>
+<text x="351.0" y="323.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Поиск и меню</text>
+<text x="1223" y="328.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Корзина одного ресторана</text>
+<rect x="52" y="346" width="1536" height="42" rx="6" fill="#F3F6FA" stroke="none" stroke-width="1.5"/>
+<line x1="196" y1="344" x2="196" y2="388" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="344" x2="506" y2="388" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="344" x2="803" y2="388" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="344" x2="1083" y2="388" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="371.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-3</text>
+<line x1="196" y1="378" x2="506" y2="378" stroke="#225CAB" stroke-width="2.3" marker-end="url(#a225CAB)"/>
+<text x="351.0" y="367.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Промо, цена и минимум</text>
+<text x="1223" y="372.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Предложение на 5 минут</text>
+<line x1="196" y1="388" x2="196" y2="432" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="388" x2="506" y2="432" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="388" x2="803" y2="432" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="388" x2="1083" y2="432" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="415.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-4</text>
+<line x1="196" y1="422" x2="506" y2="422" stroke="#225CAB" stroke-width="2.3" marker-end="url(#a225CAB)"/>
+<text x="351.0" y="411.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Отправить заказ¹</text>
+<text x="1223" y="416.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Оплачен или наличные → кухня</text>
+<rect x="52" y="434" width="1536" height="42" rx="6" fill="#F3F6FA" stroke="none" stroke-width="1.5"/>
+<line x1="196" y1="432" x2="196" y2="476" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="432" x2="506" y2="476" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="432" x2="803" y2="476" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="432" x2="1083" y2="476" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="459.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-5</text>
+<line x1="803" y1="466" x2="506" y2="466" stroke="#00776D" stroke-width="2.3" marker-end="url(#a00776D)"/>
+<text x="654.5" y="455.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">Принять + время</text>
+<text x="1223" y="460.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">ACCEPTED · старт подбора</text>
+<line x1="196" y1="476" x2="196" y2="520" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="476" x2="506" y2="520" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="476" x2="803" y2="520" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="476" x2="1083" y2="520" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="503.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-6</text>
+<line x1="803" y1="510" x2="506" y2="510" stroke="#00776D" stroke-width="2.3" marker-end="url(#a00776D)"/>
+<text x="654.5" y="499.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">Начать готовить</text>
+<text x="1223" y="504.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">COOKING · отмена ограничена</text>
+<rect x="52" y="522" width="1536" height="42" rx="6" fill="#F3F6FA" stroke="none" stroke-width="1.5"/>
+<line x1="196" y1="520" x2="196" y2="564" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="520" x2="506" y2="564" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="520" x2="803" y2="564" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="520" x2="1083" y2="564" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="547.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-7</text>
+<line x1="1083" y1="554" x2="506" y2="554" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="794.5" y="543.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">Принять предложение</text>
+<text x="1223" y="548.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">ASSIGNED · этап кухни прежний</text>
+<line x1="196" y1="564" x2="196" y2="608" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="564" x2="506" y2="608" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="564" x2="803" y2="608" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="564" x2="1083" y2="608" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="591.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-8</text>
+<line x1="803" y1="598" x2="506" y2="598" stroke="#00776D" stroke-width="2.3" marker-end="url(#a00776D)"/>
+<text x="654.5" y="587.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">Отметить готовность</text>
+<text x="1223" y="592.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">READY · ждём выдачи</text>
+<rect x="52" y="610" width="1536" height="42" rx="6" fill="#F3F6FA" stroke="none" stroke-width="1.5"/>
+<line x1="196" y1="608" x2="196" y2="652" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="608" x2="506" y2="652" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="608" x2="803" y2="652" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="608" x2="1083" y2="652" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="635.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-9</text>
+<line x1="1083" y1="642" x2="506" y2="642" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="794.5" y="631.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">Забрал после отметки ресторана</text>
+<text x="1223" y="636.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">PICKED_UP · карта и ETA</text>
+<line x1="196" y1="652" x2="196" y2="696" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="652" x2="506" y2="696" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="652" x2="803" y2="696" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="652" x2="1083" y2="696" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="679.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-10</text>
+<line x1="1083" y1="686" x2="506" y2="686" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="794.5" y="675.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">Прибыл</text>
+<text x="1223" y="680.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">ARRIVED · встреча</text>
+<rect x="52" y="698" width="1536" height="42" rx="6" fill="#F3F6FA" stroke="none" stroke-width="1.5"/>
+<line x1="196" y1="696" x2="196" y2="740" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="696" x2="506" y2="740" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="696" x2="803" y2="740" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="696" x2="1083" y2="740" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="723.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-11</text>
+<line x1="1083" y1="730" x2="506" y2="730" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="794.5" y="719.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">Вручил, подтвердил оплату</text>
+<text x="1223" y="724.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">DELIVERED либо долг</text>
+<line x1="196" y1="740" x2="196" y2="784" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="506" y1="740" x2="506" y2="784" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="803" y1="740" x2="803" y2="784" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<line x1="1083" y1="740" x2="1083" y2="784" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
+<text x="66" y="767.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-12</text>
+<line x1="196" y1="774" x2="506" y2="774" stroke="#225CAB" stroke-width="2.3" marker-end="url(#a225CAB)"/>
+<text x="351.0" y="763.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Оценка и отзыв</text>
+<text x="1223" y="768.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">История и начисление баллов</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">CF-6 и CF-7 взаимозаменяемы. Готовность подтверждает кухня, забор — курьер. До забора клиент не видит точную позицию.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">¹ Онлайн — только после подтверждения провайдера. Задержка оплаты показана на схеме 08, замена блюда — на схеме 09. Долг при наличных — схема 14.</text>
+</svg>

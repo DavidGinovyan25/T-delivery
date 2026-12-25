@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Кто отвечает за доставку</title><desc>55+ городов  /  5 стран  /  2 континента     •     1,5 млн заказов в день сегодня     →     3 млн через год     →     5 млн в расчёте</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">01</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    ЗАДАЧА И ГРАНИЦЫ</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Кто отвечает за доставку</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">55+ городов  /  5 стран  /  2 континента     •     1,5 млн заказов в день сегодня     →     3 млн через год     →     5 млн в расчёте</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="213" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="230" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Клиент</text>
+<text x="75" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Выбирает адрес и блюда. Видит</text>
+<text x="75" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">цену, решение по замене, этап и</text>
+<text x="75" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">карту.</text>
+<rect x="622" y="213" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="230" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">T-Delivery · оформление</text>
+<text x="645" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Каталог, корзина, проверка цены,</text>
+<text x="645" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">промо, баллы и состояние оплаты.</text>
+<rect x="1192" y="213" width="396" height="146" rx="13" fill="#FFF7D6" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="230" width="5" height="112" rx="2" fill="#8C5800" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#8C5800">Платёжный партнёр</text>
+<text x="1215" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Карты, СБП, кошельки и M-Pesa.</text>
+<text x="1215" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Подтверждает сумму и сообщает</text>
+<text x="1215" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">итог операции.</text>
+<line x1="452" y1="296" x2="617" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">поиск, заказ</text>
+<text x="534.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">и оплата</text>
+<line x1="1022" y1="296" x2="1187" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">сессия или</text>
+<text x="1104.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">возврат</text>
+<rect x="52" y="423" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="440" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Ресторан</text>
+<text x="75" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Подтверждает заказ, задаёт время,</text>
+<text x="75" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">меняет наличие и передаёт пакет.</text>
+<rect x="622" y="423" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="440" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">T-Delivery · исполнение</text>
+<text x="645" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Единый этап, назначение курьера,</text>
+<text x="645" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">уведомления, история и расчёты.</text>
+<rect x="1192" y="423" width="396" height="146" rx="13" fill="#FFF7D6" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="440" width="5" height="112" rx="2" fill="#8C5800" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#8C5800">Push, SMS, звонок</text>
+<text x="1215" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Доставляют уведомление.</text>
+<text x="1215" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Пропущенное событие можно</text>
+<text x="1215" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">восстановить по заказу.</text>
+<line x1="452" y1="506" x2="617" y2="506" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="473.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">меню и этап</text>
+<text x="534.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">кухни</text>
+<line x1="1022" y1="506" x2="1187" y2="506" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="473.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">сообщение</text>
+<text x="1104.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">по каналу</text>
+<rect x="52" y="633" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="650" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Курьер</text>
+<text x="75" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Принимает предложение,</text>
+<text x="75" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">подтверждает забор, вручение и</text>
+<text x="75" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">полученные наличные.</text>
+<rect x="622" y="633" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="650" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">T-Delivery · доставка</text>
+<text x="645" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Маршрут, координаты, ETA и доступ</text>
+<text x="645" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">к карте. Оператор города видит сбои</text>
+<text x="645" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">и сроки.</text>
+<rect x="1192" y="633" width="396" height="146" rx="13" fill="#FFF7D6" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="650" width="5" height="112" rx="2" fill="#8C5800" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#8C5800">Поставщик карт</text>
+<text x="1215" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Поиск пути, геокодирование. При</text>
+<text x="1215" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">неточности — точка, ориентир и</text>
+<text x="1215" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">связь с клиентом.</text>
+<line x1="452" y1="716" x2="617" y2="716" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="683.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">положение</text>
+<text x="534.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">и действия</text>
+<line x1="1022" y1="716" x2="1187" y2="716" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="683.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">маршрут</text>
+<text x="1104.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">и время</text>
+<line x1="745" y1="362" x2="745" y2="419" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="757" y="396.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">подтверждённый заказ</text>
+<line x1="745" y1="572" x2="745" y2="629" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="757" y="606.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">активное назначение</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Один ресторан на заказ. Цель — сократить среднее время от подтверждения клиентом до вручения с 35 до 25 минут.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Слева — приложения участников. В центре — ответственность платформы. Справа — внешние партнёры. Стрелка показывает инициатора запроса.</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Из московского ДЦ в облако по одному рынку</title><desc>Strangler Fig через единый вход. Прежняя версия приложения читает новую схему до завершения периода совместимости.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">16</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    МИГРАЦИЯ И ОТКАТ</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Из московского ДЦ в облако по одному рынку</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Strangler Fig через единый вход. Прежняя версия приложения читает новую схему до завершения периода совместимости.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="216" width="396" height="145" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="233" width="5" height="111" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="253.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">01 · Исходная система</text>
+<text x="75" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Django + PostgreSQL + Redis.</text>
+<text x="75" y="311.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Добавить ID, аудит, outbox, версии и</text>
+<text x="75" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">контрактные тесты.</text>
+<line x1="452" y1="291" x2="617" y2="291" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="258.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">ввести</text>
+<text x="534.5" y="279.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">шлюз</text>
+<rect x="622" y="216" width="396" height="145" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="233" width="5" height="111" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="253.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">02 · Вынести чтение</text>
+<text x="645" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Шлюз и флаги по городам. Зеркало</text>
+<text x="645" y="311.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">поиска и GPS. Новая логика пока без</text>
+<text x="645" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">реальных операций.</text>
+<line x1="1022" y1="291" x2="1187" y2="291" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="258.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">сверить</text>
+<text x="1104.5" y="279.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">снимки</text>
+<rect x="1192" y="216" width="396" height="145" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="233" width="5" height="111" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="253.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">03 · Передать запись</text>
+<text x="1215" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Снимок и журнал до нулевого лага.</text>
+<text x="1215" y="311.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Оградить старого писателя, сверить</text>
+<text x="1215" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">суммы, сменить эпоху.</text>
+<text x="54" y="416.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#132943">Канареечный выпуск  /  по рынку и заказу</text>
+<rect x="52" y="444" width="220" height="57" rx="9" fill="#EDF3FA" stroke="none" stroke-width="1.5"/>
+<text x="162" y="480.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#225CAB">Сотрудники</text>
+<line x1="277" y1="473" x2="309" y2="473" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<rect x="315" y="444" width="220" height="57" rx="9" fill="#EDF3FA" stroke="none" stroke-width="1.5"/>
+<text x="425" y="480.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#225CAB">1%</text>
+<line x1="540" y1="473" x2="572" y2="473" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<rect x="578" y="444" width="220" height="57" rx="9" fill="#EDF3FA" stroke="none" stroke-width="1.5"/>
+<text x="688" y="480.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#225CAB">5%</text>
+<line x1="803" y1="473" x2="835" y2="473" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<rect x="841" y="444" width="220" height="57" rx="9" fill="#EDF3FA" stroke="none" stroke-width="1.5"/>
+<text x="951" y="480.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#225CAB">25%</text>
+<line x1="1066" y1="473" x2="1098" y2="473" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<rect x="1104" y="444" width="220" height="57" rx="9" fill="#EDF3FA" stroke="none" stroke-width="1.5"/>
+<text x="1214" y="480.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#225CAB">50%</text>
+<line x1="1329" y1="473" x2="1361" y2="473" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<rect x="1367" y="444" width="220" height="57" rx="9" fill="#E7F5F1" stroke="none" stroke-width="1.5"/>
+<text x="1477" y="480.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#00776D">100%</text>
+<text x="54" y="542.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#425872">Каждая ступень ≥30 мин и ≥500 заказов. Дубль списания, чужие данные или потеря заказа останавливают выпуск сразу.</text>
+<text x="54" y="601.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#B0422D">Возврат предыдущей версии  /  цель 240 с от решения</text>
+<rect x="52" y="622" width="369" height="158" rx="13" fill="#FFF0E9" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="639" width="5" height="124" rx="2" fill="#B0422D" stroke="none" stroke-width="1.5"/>
+<text x="75" y="659.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#B0422D">0–30 с · стоп</text>
+<text x="75" y="692.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Остановить волну, выключить</text>
+<text x="75" y="717.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">флаг и при необходимости</text>
+<text x="75" y="742.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">изолировать метод оплаты.</text>
+<rect x="441" y="622" width="369" height="158" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="442" y="639" width="5" height="124" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="464" y="659.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">30–90 с · вход</text>
+<text x="464" y="692.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Через L7 перевести API на</text>
+<text x="464" y="717.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">прогретую версию. Проверить её</text>
+<text x="464" y="742.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ёмкость и готовность.</text>
+<rect x="830" y="622" width="369" height="158" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="831" y="639" width="5" height="124" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="853" y="659.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">90–150 с · задачи</text>
+<text x="853" y="692.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Сменить эпоху, передать</text>
+<text x="853" y="717.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">незавершённые операции.</text>
+<text x="853" y="742.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Сохранить ключи.</text>
+<rect x="1219" y="622" width="369" height="158" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="1220" y="639" width="5" height="124" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1242" y="659.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">150–240 с · проверка</text>
+<text x="1242" y="692.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Контрольный заказ, тест PSP,</text>
+<text x="1242" y="717.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">статусы, p95 и 5xx. При сбое —</text>
+<text x="1242" y="742.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">аварийная процедура.</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Откат меняет обработчики, владелец данных остаётся прежним. Обратная миграция БД требует отдельной сверки.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Порог ТЗ — rollback &lt;5 минут. Таймер не включает обнаружение дефекта. Потеря площадки рассматривается отдельно на схеме 15.</text>
+</svg>

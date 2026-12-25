@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Какие записи принадлежат заказу</title><desc>Один ресторан, один клиент и несколько строк заказа. Стрелка идёт от родительской записи к зависимым по внешнему ключу.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">03</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    МОДЕЛЬ ДАННЫХ</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Какие записи принадлежат заказу</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Один ресторан, один клиент и несколько строк заказа. Стрелка идёт от родительской записи к зависимым по внешнему ключу.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="210" width="396" height="134" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="227" width="5" height="100" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="247.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Клиент · customer</text>
+<text x="75" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK customer_id, рынок, язык. У</text>
+<text x="75" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">клиента несколько адресов и</text>
+<text x="75" y="330.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">кошелёк баллов.</text>
+<rect x="622" y="210" width="396" height="134" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="227" width="5" height="100" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="247.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Заказ · orders</text>
+<text x="645" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK order_id, FK customer_id, FK</text>
+<text x="645" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">restaurant_id, stage, version, currency,</text>
+<text x="645" y="330.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">total_minor.</text>
+<rect x="1192" y="210" width="396" height="134" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="227" width="5" height="100" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="247.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Ресторан · restaurant</text>
+<text x="1215" y="280.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK restaurant_id, city_id, часы, кухня,</text>
+<text x="1215" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">координаты, минимум.</text>
+<rect x="52" y="429" width="396" height="134" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="446" width="5" height="100" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="75" y="466.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">Попытка · payment_attempt</text>
+<text x="75" y="499.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK attempt_id, FK order_id, method,</text>
+<text x="75" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">amount_minor, status, provider_ref.</text>
+<rect x="622" y="429" width="396" height="134" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="446" width="5" height="100" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="466.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Позиция · order_item</text>
+<text x="645" y="499.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK order_id + line_no, FK dish_id, qty,</text>
+<text x="645" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">unit_minor, discount_minor. Снимок</text>
+<text x="645" y="549.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">цены.</text>
+<rect x="1192" y="429" width="396" height="134" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="446" width="5" height="100" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="466.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Блюдо · dish</text>
+<text x="1215" y="499.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK dish_id, FK restaurant_id,</text>
+<text x="1215" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">menu_version, unit_minor, аллергены.</text>
+<text x="1215" y="549.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Наличие по revision.</text>
+<rect x="52" y="648" width="396" height="134" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="665" width="5" height="100" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="75" y="685.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">Возврат · refund</text>
+<text x="75" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK refund_id, FK attempt_id,</text>
+<text x="75" y="743.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">reason_id, amount_minor, status.</text>
+<rect x="622" y="648" width="396" height="134" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="665" width="5" height="100" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="685.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Замена · substitution</text>
+<text x="645" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK change_id, FK order_id + line_no,</text>
+<text x="645" y="743.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">delta_minor, decision, expires_at.</text>
+<rect x="1192" y="648" width="396" height="134" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="665" width="5" height="100" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="685.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Назначение · assignment</text>
+<text x="1215" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PK assignment_id, FK order_id, FK</text>
+<text x="1215" y="743.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">courier_id, slot, state. Курьер 1 → N</text>
+<text x="1215" y="768.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">назначений.</text>
+<line x1="452" y1="275" x2="617" y2="275" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="242.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">1 → N</text>
+<text x="534.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">оформляет</text>
+<line x1="1188" y1="275" x2="1023" y2="275" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1105.5" y="242.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">1 → N</text>
+<text x="1105.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">получает</text>
+<line x1="1188" y1="505" x2="1023" y2="505" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1149" y="487.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#425872">1 → N</text>
+<line x1="760" y1="348" x2="760" y2="425" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="772" y="392.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">1 → N строк</text>
+<line x1="1290" y1="348" x2="1290" y2="425" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1302" y="392.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">1 → N блюд</text>
+<line x1="150" y1="567" x2="150" y2="644" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="162" y="611.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">1 → N возвратов</text>
+<line x1="745" y1="567" x2="745" y2="644" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="757" y="611.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">1 → N изменений</text>
+<line x1="677" y1="345" x2="677" y2="388" stroke="#425872" stroke-width="2.3" />
+<line x1="677" y1="388" x2="248" y2="388" stroke="#425872" stroke-width="2.3" />
+<line x1="248" y1="388" x2="248" y2="425" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="462" y="375.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">1 → N попыток оплаты</text>
+<line x1="962" y1="345" x2="962" y2="388" stroke="#425872" stroke-width="2.3" />
+<line x1="962" y1="388" x2="1106" y2="388" stroke="#425872" stroke-width="2.3" />
+<line x1="1106" y1="388" x2="1106" y2="712" stroke="#425872" stroke-width="2.3" />
+<line x1="1106" y1="712" x2="1188" y2="712" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1055" y="374.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">1 → N назначений</text>
+<rect x="1100" y="498" width="12" height="14" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<line x1="1093" y1="505" x2="1114" y2="505" stroke="#425872" stroke-width="2.3" />
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Одна активная связь заказа с курьером, один заказ на слот, одна проводка на ключ операции.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">PK — первичный ключ, FK — ссылка на запись, N — несколько записей. Пересечение без точки не соединяет линии. Проводки раскрыты на схеме 11.</text>
+</svg>

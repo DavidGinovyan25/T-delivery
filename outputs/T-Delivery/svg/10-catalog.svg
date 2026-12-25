@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Как убрать блюдо из поиска за 30 секунд</title><desc>Доступность меняется чаще, чем описание. Отдельная проверка не даёт продать блюдо, которое ещё видно в старой выдаче.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">10</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    КОМПОНЕНТ  1   /   P01</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Как убрать блюдо из поиска за 30 секунд</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Доступность меняется чаще, чем описание. Отдельная проверка не даёт продать блюдо, которое ещё видно в старой выдаче.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="213" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="230" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Ресторан</text>
+<text x="75" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Отмечает блюдо и остаток.</text>
+<text x="75" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Передаёт ожидаемую версию</text>
+<text x="75" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">наличия.</text>
+<rect x="622" y="213" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="230" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Ядро · транзакция</text>
+<text x="645" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Проверка revision, изменение</text>
+<text x="645" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">availability и запись события в outbox.</text>
+<rect x="1192" y="213" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="230" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">Проекция наличия</text>
+<text x="1215" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Принимает только более новую</text>
+<text x="1215" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">версию. Инвалидирует кэш и</text>
+<text x="1215" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">обновляет индекс.</text>
+<line x1="452" y1="296" x2="617" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">POST</text>
+<text x="534.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">availability</text>
+<line x1="1022" y1="296" x2="1187" y2="296" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="1104.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">событие</text>
+<text x="1104.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">с revision</text>
+<rect x="52" y="423" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="440" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Клиент</text>
+<text x="75" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Ищет по цене, рейтингу, кухне и</text>
+<text x="75" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">времени. Получает блюда в</text>
+<text x="75" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">доступной зоне.</text>
+<rect x="622" y="423" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="440" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Поисковый пул</text>
+<text x="645" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">OpenSearch даёт кандидатов.</text>
+<text x="645" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Общий кэш учитывает город, язык,</text>
+<text x="645" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">фильтры и версию.</text>
+<rect x="1192" y="423" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="440" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">Быстрый фильтр</text>
+<text x="1215" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Снимает недоступные блюда. На</text>
+<text x="1215" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">открытом экране push и опрос до 10</text>
+<text x="1215" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">с.</text>
+<line x1="452" y1="506" x2="617" y2="506" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">GET search</text>
+<line x1="1022" y1="506" x2="1187" y2="506" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="473.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">проверить</text>
+<text x="1104.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">наличие</text>
+<rect x="52" y="633" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="650" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Оформление</text>
+<text x="75" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Телефон передаёт quote_id. Клиенту</text>
+<text x="75" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">важно согласовать итоговую</text>
+<text x="75" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">стоимость.</text>
+<rect x="622" y="633" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="650" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Проверка у владельца</text>
+<text x="645" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Повторно сверяем часы, меню, цену,</text>
+<text x="645" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">минимум и наличие в транзакции.</text>
+<rect x="1192" y="633" width="396" height="146" rx="13" fill="#FFF0E9" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="650" width="5" height="112" rx="2" fill="#B0422D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#B0422D">409 · новый расчёт</text>
+<text x="1215" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">До оплаты — согласование новой</text>
+<text x="1215" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">корзины. Если уже оплачено —</text>
+<text x="1215" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">EF-3.2 на схеме 09.</text>
+<line x1="452" y1="716" x2="617" y2="716" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">POST orders</text>
+<line x1="1022" y1="716" x2="1187" y2="716" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="1104.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">расхождение</text>
+<line x1="1315" y1="362" x2="1315" y2="419" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="1327" y="396.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#00776D">версия и стоп-лист</text>
+<line x1="745" y1="572" x2="745" y2="629" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="757" y="606.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">проверка при оплате</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Целевой путь 2 + 3 + 3 + 5 + 5 = 18 с. Если актуальность нельзя подтвердить, заказ позиции временно закрыт.</text>
+<line x1="56" y1="919" x2="105" y2="919" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="118" y="924.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#425872">действие или запрос</text>
+<line x1="391" y1="919" x2="440" y2="919" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="453" y="924.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#425872">событие или фоновая задача</text>
+<line x1="809" y1="919" x2="858" y2="919" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="871" y="924.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start" fill="#425872">ошибка или компенсация</text>
+<text x="1584" y="924.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="end" fill="#425872">Читать слева направо и сверху вниз</text>
+</svg>

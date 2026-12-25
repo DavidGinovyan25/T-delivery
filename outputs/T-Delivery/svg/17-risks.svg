@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Пятнадцать ситуаций из условий задачи</title><desc>Жёлтым отмечены 10 приоритетных случаев. Выбор основан на риске потери денег, необратимых действий и остановки активных доставок.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">17</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    ПРОБЛЕМЫ КОМАНДЫ</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Пятнадцать ситуаций из условий задачи</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Жёлтым отмечены 10 приоритетных случаев. Выбор основан на риске потери денег, необратимых действий и остановки активных доставок.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="204" width="1536" height="45" rx="7" fill="#132943" stroke="none" stroke-width="1.5"/>
+<text x="65" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">ID</text>
+<text x="147" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Основание</text>
+<text x="355" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Ситуация и последствие</text>
+<text x="927" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Участники</text>
+<text x="1097" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Контроль после восстановления</text>
+<rect x="52" y="251" width="1536" height="35" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="274.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#225CAB">P01</text>
+<text x="147" y="274.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR1 · NFR2</text>
+<text x="355" y="274.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">В выдаче осталось закончившееся блюдо</text>
+<text x="927" y="274.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р</text>
+<text x="1097" y="274.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Витрина &lt;30 с, проверка версии при заказе</text>
+<rect x="56" y="292" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="309.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P02</text>
+<text x="147" y="309.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR2 · CF-4</text>
+<text x="355" y="309.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Обрыв после POST грозит двойным заказом</text>
+<text x="927" y="309.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д</text>
+<text x="1097" y="309.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">20 повторов дают один заказ и резерв</text>
+<rect x="52" y="321" width="1536" height="35" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="56" y="327" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="344.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P03</text>
+<text x="147" y="344.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR6 · EF-5.2</text>
+<text x="355" y="344.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Банк молчит, клиент пытается заплатить снова</text>
+<text x="927" y="344.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, О</text>
+<text x="1097" y="344.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Сверка попытки, одна карточка у кухни</text>
+<rect x="56" y="362" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="379.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P04</text>
+<text x="147" y="379.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR6 · EF-5.2.В</text>
+<text x="355" y="379.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Деньги пришли после отмены заказа</text>
+<text x="927" y="379.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, О</text>
+<text x="1097" y="379.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Один возврат, заказ остаётся закрытым</text>
+<rect x="52" y="391" width="1536" height="35" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="56" y="397" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="414.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P05</text>
+<text x="147" y="414.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR2 · CF-4/5</text>
+<text x="355" y="414.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Ресторан закрылся и не принял оплаченный заказ</text>
+<text x="927" y="414.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, О</text>
+<text x="1097" y="414.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Таймер против ACCEPT, одно решение</text>
+<rect x="56" y="432" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="449.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P06</text>
+<text x="147" y="449.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR2 · EF-3.2</text>
+<text x="355" y="449.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Не хватает порции, цена изменилась после оплаты</text>
+<text x="927" y="449.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д</text>
+<text x="1097" y="449.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Ответ или таймер, одна новая сумма</text>
+<rect x="52" y="461" width="1536" height="35" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="56" y="467" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="484.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P07</text>
+<text x="147" y="484.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR2 · CF-6/7</text>
+<text x="355" y="484.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Отмена совпала с началом приготовления</text>
+<text x="927" y="484.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д, О</text>
+<text x="1097" y="484.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Побеждает один переход по версии</text>
+<rect x="56" y="502" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="519.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P08</text>
+<text x="147" y="519.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR4 · CF-7</text>
+<text x="355" y="519.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Два курьера ответили на разные предложения</text>
+<text x="927" y="519.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д</text>
+<text x="1097" y="519.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Один действующий epoch и один забор</text>
+<rect x="52" y="531" width="1536" height="35" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="554.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#225CAB">P09</text>
+<text x="147" y="554.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR4 · 50 тыс.</text>
+<text x="355" y="554.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Нет свободного курьера, готовый заказ остывает</text>
+<text x="927" y="554.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д, О</text>
+<text x="1097" y="554.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Квота слотов и эскалация диспетчеру</text>
+<rect x="56" y="572" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="589.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P10</text>
+<text x="147" y="589.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR5 · CF-9/11</text>
+<text x="355" y="589.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">После выдачи нет сети, на карте старая точка</text>
+<text x="927" y="589.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д, О</text>
+<text x="1097" y="589.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Возраст точки, повтор команд по порядку</text>
+<rect x="52" y="601" width="1536" height="35" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="624.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#225CAB">P11</text>
+<text x="147" y="624.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Адресация</text>
+<text x="355" y="624.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Курьер у другого входа, номера дома нет</text>
+<text x="927" y="624.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Д, О</text>
+<text x="1097" y="624.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Точка, ориентир, звонок, факт вручения</text>
+<text x="65" y="659.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#225CAB">P12</text>
+<text x="147" y="659.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">ОАЭ · +50 °C</text>
+<text x="355" y="659.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">В жару выбрана машина без кондиционера</text>
+<text x="927" y="659.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д, О</text>
+<text x="1097" y="659.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Жёсткий фильтр до оценки маршрута</text>
+<rect x="52" y="671" width="1536" height="35" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="56" y="677" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="694.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P13</text>
+<text x="147" y="694.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR6 · CF-11</text>
+<text x="355" y="694.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Еду вручили, наличные ещё не получены</text>
+<text x="927" y="694.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д, О</text>
+<text x="1097" y="694.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Долг до одной подтверждённой оплаты</text>
+<text x="65" y="729.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#225CAB">P14</text>
+<text x="147" y="729.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">FR3 · NFR5</text>
+<text x="355" y="729.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Два заказа расходуют один купон и баллы</text>
+<text x="927" y="729.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, О</text>
+<text x="1097" y="729.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Один резерв, баланс не уходит в минус</text>
+<rect x="52" y="741" width="1536" height="35" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<rect x="56" y="747" width="70" height="23" rx="4" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="65" y="764.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">P15</text>
+<text x="147" y="764.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">NFR4 · ×100</text>
+<text x="355" y="764.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Акция вытесняет команды активных доставок</text>
+<text x="927" y="764.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">К, Р, Д, О</text>
+<text x="1097" y="764.8" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Изоляция квот, нет потерянных заказов</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.35" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#FFFFFF">Пять дополнительных рисков P16–P20 · потеря публикации, авария ДЦ, смена курьера после выдачи, чужой заказ и дубль выплаты.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">К — клиент, Р — ресторан, Д — курьер доставки, О — операции. Детальные проверки — раздел 08. Нумерацию ввела команда.</text>
+</svg>

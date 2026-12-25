@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Один владелец записи на каждый заказ</title><desc>Вход страны направляет запрос к владельцу заказа. Чтение, запись и живые соединения масштабируются независимо.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">05</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    АРХИТЕКТУРА</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Один владелец записи на каждый заказ</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Вход страны направляет запрос к владельцу заказа. Чтение, запись и живые соединения масштабируются независимо.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="205" width="396" height="141" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="222" width="5" height="107" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="242.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Клиент, ресторан и курьер</text>
+<text x="75" y="275.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Клиент оформляет заказ, кухня</text>
+<text x="75" y="300.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">меняет этап, курьер подтверждает</text>
+<text x="75" y="325.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">забор и отправляет GPS.</text>
+<rect x="52" y="425" width="396" height="141" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="442" width="5" height="107" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="75" y="462.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Каталог · пул чтения</text>
+<text x="75" y="495.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Поиск, меню, фильтр наличия и</text>
+<text x="75" y="520.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">рекомендации. Публичные фото</text>
+<text x="75" y="545.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">доставляет CDN.</text>
+<rect x="52" y="644" width="396" height="141" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="661" width="5" height="107" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="75" y="681.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">OpenSearch + Redis</text>
+<text x="75" y="714.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Поисковый индекс и кэш</text>
+<text x="75" y="739.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">восстанавливаются по версиям.</text>
+<text x="75" y="764.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Фото в объектном хранилище.</text>
+<rect x="622" y="205" width="396" height="141" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="222" width="5" height="107" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="645" y="242.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">WAF → L7 → Gateway</text>
+<text x="645" y="275.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Квоты, маршрутизация по стране и</text>
+<text x="645" y="300.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">группе заказов. Короткие запросы</text>
+<text x="645" y="325.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">или постоянный WSS.</text>
+<rect x="622" y="425" width="396" height="141" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="442" width="5" height="107" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="462.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Ядро · Django + задачи</text>
+<text x="645" y="495.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Цена, заказ, кухня, расчёты. Подбор</text>
+<text x="645" y="520.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">проверяет и фиксирует слот</text>
+<text x="645" y="545.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">курьера. Адаптеры к PSP.</text>
+<rect x="622" y="644" width="396" height="141" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="661" width="5" height="107" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="645" y="681.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">PostgreSQL + outbox</text>
+<text x="645" y="714.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Заказы, меню, слоты, проводки.</text>
+<text x="645" y="739.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Outbox → RabbitMQ → проекции,</text>
+<text x="645" y="764.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">уведомления и отчёты.</text>
+<rect x="1192" y="205" width="396" height="141" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="222" width="5" height="107" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="242.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Идентификация и доступ</text>
+<text x="1215" y="275.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">OTP или OAuth. Проверка токена и</text>
+<text x="1215" y="300.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">роли. Привязку к объекту проверяет</text>
+<text x="1215" y="325.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">обработчик команды.</text>
+<rect x="1192" y="425" width="396" height="141" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="442" width="5" height="107" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="462.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Realtime · ASGI и WSS</text>
+<text x="1215" y="495.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Позиции, ETA, подписки активных</text>
+<text x="1215" y="520.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">заказов. Передача клиенту после</text>
+<text x="1215" y="545.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">подтверждения забора.</text>
+<rect x="1192" y="644" width="396" height="141" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="661" width="5" height="107" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="681.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">Redis GEO + Pub/Sub</text>
+<text x="1215" y="714.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Последняя точка, геоячейка и</text>
+<text x="1215" y="739.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">привязка подключения. Данные</text>
+<text x="1215" y="764.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">восстанавливаются с телефона.</text>
+<line x1="452" y1="275" x2="617" y2="275" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="242.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">HTTPS </text>
+<text x="534.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">и WSS</text>
+<line x1="1022" y1="275" x2="1187" y2="275" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="242.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">проверка</text>
+<text x="1104.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">доступа</text>
+<line x1="820" y1="346" x2="820" y2="420" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<line x1="250" y1="379" x2="1390" y2="379" stroke="#425872" stroke-width="2.3" />
+<line x1="250" y1="379" x2="250" y2="421" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<line x1="1390" y1="379" x2="1390" y2="421" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="426" y="369.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">Поиск и меню</text>
+<text x="1204" y="369.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">GPS и статусы</text>
+<text x="836" y="407.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">Команды ролей</text>
+<line x1="1188" y1="501" x2="1022" y2="501" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1105.0" y="468.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">кандидаты</text>
+<text x="1105.0" y="489.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">и ETA</text>
+<line x1="452" y1="501" x2="617" y2="501" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="468.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">сверка</text>
+<text x="534.5" y="489.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">наличия</text>
+<line x1="163" y1="570" x2="163" y2="640" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="175" y="610.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">Чтение индекса</text>
+<line x1="735" y1="570" x2="735" y2="640" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="747" y="610.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">Транзакция</text>
+<line x1="1303" y1="570" x2="1303" y2="640" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1315" y="610.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">Новая точка</text>
+<line x1="617" y1="726" x2="452" y2="726" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="534.5" y="693.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">наличие</text>
+<text x="534.5" y="714.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">и цены</text>
+<line x1="1022" y1="726" x2="1187" y2="726" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="1104.5" y="693.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">сигнал</text>
+<text x="1104.5" y="714.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">о статусе</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Заказ и outbox фиксируются вместе. Подтверждение оплаты приходит через адаптер PSP, позиции курьера обходят БД заказов.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Сплошная линия — запрос или команда. Пунктир — событие через брокер и обработчик. Ответ идёт по тому же каналу. Отдельно о платежах — схема 11.</text>
+</svg>
