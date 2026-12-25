@@ -45,10 +45,10 @@
 <text x="75" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">прежним.</text>
 <rect x="622" y="423" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
 <rect x="623" y="440" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
-<text x="645" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">SEARCHING → OFFERED</text>
-<text x="645" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">После ACCEPTED подбираем</text>
-<text x="645" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">курьера. При отказе или таймауте</text>
-<text x="645" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">обновляем epoch.</text>
+<text x="645" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">CF-5 · SEARCHING</text>
+<text x="645" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PLANNED → RESERVED →</text>
+<text x="645" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">OFFERED. После отказа или</text>
+<text x="645" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">таймаута новая эпоха.</text>
 <rect x="1192" y="423" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
 <rect x="1193" y="440" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
 <text x="1215" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">CF-6 · COOKING</text>
@@ -85,6 +85,10 @@
 <text x="1327" y="396.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">START</text>
 <line x1="1315" y1="572" x2="1315" y2="629" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
 <text x="1327" y="606.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">READY</text>
+<line x1="1205" y1="362" x2="1205" y2="390" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" />
+<line x1="1205" y1="390" x2="825" y2="390" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" />
+<line x1="825" y1="390" x2="825" y2="420" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="1000" y="380.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00776D">Запуск подбора</text>
 <rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
 <rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
 <text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Гонка CF-6 и CF-7 безопасна. Бесплатную отмену закрывает только успешный START. Отмена отзывает все предложения.</text>

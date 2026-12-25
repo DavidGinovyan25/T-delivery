@@ -20,12 +20,12 @@
 <text x="1105" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Ответ и эффект</text>
 <rect x="52" y="251" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
 <text x="65" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Клиент</text>
-<text x="260" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">GET /search</text>
-<text x="655" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">city_id, address_id, кухня, цена, ETA</text>
-<text x="1105" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · рестораны, доступные блюда и версия</text>
+<text x="260" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /addresses</text>
+<text x="655" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">точка, instruction для курьера</text>
+<text x="1105" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">201 · id адреса с инструкцией</text>
 <text x="65" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Клиент</text>
 <text x="260" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /quotes</text>
-<text x="655" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ресторан, позиции, версия, баллы, промо</text>
+<text x="655" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">address_id, items[].kitchen_comment, версия</text>
 <text x="1105" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · quote_id, цена, минимум и expires_at</text>
 <rect x="52" y="383" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
 <text x="65" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Клиент</text>
@@ -53,7 +53,7 @@
 <text x="65" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Участник</text>
 <text x="260" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">GET /orders/{id}</text>
 <text x="655" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ID заказа и авторизованная роль</text>
-<text x="1105" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · снимок, разрешённые поля и версия</text>
+<text x="1105" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · кухня видит строки, курьер — адрес</text>
 <rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
 <rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
 <text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Одинаковый ключ и тело возвращают результат. Та же версия у двух разных команд — одна запись и 409 у проигравшей.</text>

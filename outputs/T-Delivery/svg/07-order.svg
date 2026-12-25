@@ -29,7 +29,7 @@
 <line x1="1083" y1="256" x2="1083" y2="300" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
 <text x="66" y="283.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-1</text>
 <line x1="196" y1="290" x2="506" y2="290" stroke="#225CAB" stroke-width="2.3" marker-end="url(#a225CAB)"/>
-<text x="351.0" y="279.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Вход, адрес или точка</text>
+<text x="351.0" y="279.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Адрес и инструкция</text>
 <text x="1223" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Рынок, валюта и зона</text>
 <line x1="196" y1="300" x2="196" y2="344" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
 <line x1="506" y1="300" x2="506" y2="344" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
@@ -46,7 +46,7 @@
 <line x1="1083" y1="344" x2="1083" y2="388" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
 <text x="66" y="371.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-3</text>
 <line x1="196" y1="378" x2="506" y2="378" stroke="#225CAB" stroke-width="2.3" marker-end="url(#a225CAB)"/>
-<text x="351.0" y="367.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Промо, цена и минимум</text>
+<text x="351.0" y="367.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#225CAB">Позиции и просьба кухне</text>
 <text x="1223" y="372.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">Предложение на 5 минут</text>
 <line x1="196" y1="388" x2="196" y2="432" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
 <line x1="506" y1="388" x2="506" y2="432" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
@@ -64,7 +64,7 @@
 <text x="66" y="459.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-5</text>
 <line x1="803" y1="466" x2="506" y2="466" stroke="#00776D" stroke-width="2.3" marker-end="url(#a00776D)"/>
 <text x="654.5" y="455.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">Принять + время</text>
-<text x="1223" y="460.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">ACCEPTED · старт подбора</text>
+<text x="1223" y="460.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#132943">ACCEPTED · старт таймера</text>
 <line x1="196" y1="476" x2="196" y2="520" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
 <line x1="506" y1="476" x2="506" y2="520" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
 <line x1="803" y1="476" x2="803" y2="520" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
@@ -81,7 +81,7 @@
 <text x="66" y="547.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">CF-7</text>
 <line x1="1083" y1="554" x2="506" y2="554" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
 <text x="794.5" y="543.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">Принять предложение</text>
-<text x="1223" y="548.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">ASSIGNED · этап кухни прежний</text>
+<text x="1223" y="548.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">ASSIGNED · согласие записано</text>
 <line x1="196" y1="564" x2="196" y2="608" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
 <line x1="506" y1="564" x2="506" y2="608" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
 <line x1="803" y1="564" x2="803" y2="608" stroke="#D6DFE8" stroke-width="1.5" stroke-dasharray="7 6" />
@@ -126,6 +126,6 @@
 <text x="1223" y="768.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#132943">История и начисление баллов</text>
 <rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
 <rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
-<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">CF-6 и CF-7 взаимозаменяемы. Готовность подтверждает кухня, забор — курьер. До забора клиент не видит точную позицию.</text>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">CF-6 и CF-7 могут меняться местами. CF-5 → CF-7 заняли 8,5 с с быстрым отказом A. Таймаут даёт 14,5 с. См. схему 12.</text>
 <text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">¹ Онлайн — только после подтверждения провайдера. Задержка оплаты показана на схеме 08, замена блюда — на схеме 09. Долг при наличных — схема 14.</text>
 </svg>

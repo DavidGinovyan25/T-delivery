@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "T-Delivery • API заказа",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Проект. ID и примеры синтетические. Все суммы целые в минимальных единицах валюты. У подписанного callback отдельная авторизация."
   },
   "servers": [
@@ -173,7 +173,10 @@
           },
           "instruction": {
             "type": "string",
-            "minLength": 1
+            "minLength": 1,
+            "maxLength": 250,
+            "pattern": "\\S",
+            "description": "Инструкция по доставке для назначенного курьера. Не передаётся кухне."
           }
         },
         "required": [
@@ -346,12 +349,20 @@
           "qty": {
             "type": "integer",
             "minimum": 1
+          },
+          "kitchen_comment": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250,
+            "pattern": "\\S",
+            "description": "Просьба к кухне для одной позиции. Пропускается при отсутствии. Курьер её не получает."
           }
         },
         "required": [
           "dish_id",
           "qty"
-        ]
+        ],
+        "description": "Строка корзины. Порядок задаёт line_no с единицы. Не объединять позиции с разными просьбами."
       },
       "QuoteIn": {
         "type": "object",
@@ -480,7 +491,8 @@
         "properties": {
           "quote_id": {
             "type": "string",
-            "minLength": 1
+            "minLength": 1,
+            "description": "Ссылка на неизменяемые строки с комментариями, цену и снимок адреса с инструкцией."
           },
           "method": {
             "type": "string",
@@ -561,11 +573,13 @@
             "enum": [
               "SEARCHING",
               "PLANNED",
+              "RESERVED",
               "OFFERED",
               "ASSIGNED",
               "ON_ROUTE",
               "RELEASED"
-            ]
+            ],
+            "description": "PLANNED — список без брони, RESERVED — удержание слота, OFFERED — опубликовано предложение, ASSIGNED — согласие записано."
           },
           "change": {
             "type": "string",
@@ -624,6 +638,16 @@
           "refund_minor": {
             "type": "integer",
             "minimum": 0
+          },
+          "accepted_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "CF-5, ресторан принял заказ"
+          },
+          "assigned_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "CF-7, записано согласие текущего курьера"
           }
         },
         "required": [
@@ -663,6 +687,13 @@
           "discount_minor": {
             "type": "integer",
             "minimum": 0
+          },
+          "kitchen_comment": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250,
+            "pattern": "\\S",
+            "description": "Просьба к кухне для одной позиции. Пропускается при отсутствии. Курьер её не получает."
           }
         },
         "required": [
@@ -691,7 +722,7 @@
             "minimum": 1
           },
           "alternative": {
-            "$ref": "#/components/schemas/Line"
+            "$ref": "#/components/schemas/Substitute"
           },
           "delta_minor": {
             "type": "integer"
@@ -754,44 +785,17 @@
         ]
       },
       "Snapshot": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "order": {
-            "$ref": "#/components/schemas/Order"
+        "description": "Сервер выбирает проекцию по роли и связи с заказом. У курьера доступ к этому снимку только от ASSIGNED до вручения или освобождения.",
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/CustomerSnapshot"
           },
-          "lines": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/ReceiptLine"
-            }
+          {
+            "$ref": "#/components/schemas/RestaurantSnapshot"
           },
-          "restaurant_id": {
-            "type": "string",
-            "minLength": 1
-          },
-          "pickup_code": {
-            "type": "string",
-            "minLength": 1
-          },
-          "address": {
-            "$ref": "#/components/schemas/Address"
-          },
-          "position": {
-            "$ref": "#/components/schemas/PublicPosition"
-          },
-          "proposed_change": {
-            "$ref": "#/components/schemas/ChangeView"
-          },
-          "refund_eta_days": {
-            "type": "integer",
-            "minimum": 0
+          {
+            "$ref": "#/components/schemas/CourierSnapshot"
           }
-        },
-        "required": [
-          "order",
-          "lines",
-          "restaurant_id"
         ]
       },
       "Retry": {
@@ -1034,7 +1038,7 @@
             "minimum": 1
           },
           "alternative": {
-            "$ref": "#/components/schemas/Line"
+            "$ref": "#/components/schemas/Substitute"
           },
           "ready_at": {
             "type": "string",
@@ -1115,6 +1119,33 @@
           "pickup_at": {
             "type": "string",
             "format": "date-time"
+          },
+          "sent_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Время публикации предложения. Срок ответа отсчитывается с этого момента."
+          },
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pickup_lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "pickup_lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "dropoff_zone": {
+            "type": "string",
+            "minLength": 1
+          },
+          "duration_min": {
+            "type": "integer",
+            "minimum": 1
           }
         },
         "required": [
@@ -1122,8 +1153,15 @@
           "order_id",
           "epoch",
           "expires_at",
-          "pickup_at"
-        ]
+          "pickup_at",
+          "sent_at",
+          "restaurant_id",
+          "pickup_lat",
+          "pickup_lon",
+          "dropoff_zone",
+          "duration_min"
+        ],
+        "description": "Адрес ресторана и зона доставки без персональных данных клиента. В базовом режиме expires_at = sent_at + 8 с."
       },
       "Answer": {
         "type": "object",
@@ -1487,6 +1525,149 @@
           "reserved",
           "offers"
         ]
+      },
+      "Substitute": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "dish_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "qty": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "dish_id",
+          "qty"
+        ]
+      },
+      "CustomerSnapshot": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "order": {
+            "$ref": "#/components/schemas/Order"
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ReceiptLine"
+            }
+          },
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "address": {
+            "$ref": "#/components/schemas/Address"
+          },
+          "position": {
+            "$ref": "#/components/schemas/PublicPosition"
+          },
+          "proposed_change": {
+            "$ref": "#/components/schemas/ChangeView"
+          },
+          "refund_eta_days": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "role": {
+            "type": "string",
+            "const": "CUSTOMER"
+          }
+        },
+        "required": [
+          "role",
+          "order",
+          "restaurant_id",
+          "lines"
+        ]
+      },
+      "RestaurantSnapshot": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "order": {
+            "$ref": "#/components/schemas/Order"
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ReceiptLine"
+            }
+          },
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pickup_code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "proposed_change": {
+            "$ref": "#/components/schemas/ChangeView"
+          },
+          "role": {
+            "type": "string",
+            "const": "RESTAURANT"
+          }
+        },
+        "required": [
+          "role",
+          "order",
+          "restaurant_id",
+          "lines"
+        ]
+      },
+      "CourierSnapshot": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "order": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Order"
+              },
+              {
+                "properties": {
+                  "assignment": {
+                    "enum": [
+                      "ASSIGNED",
+                      "ON_ROUTE"
+                    ]
+                  }
+                },
+                "required": [
+                  "assignment"
+                ]
+              }
+            ]
+          },
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pickup_code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "address": {
+            "$ref": "#/components/schemas/Address"
+          },
+          "role": {
+            "type": "string",
+            "const": "COURIER"
+          }
+        },
+        "required": [
+          "role",
+          "order",
+          "restaurant_id",
+          "address"
+        ]
       }
     }
   },
@@ -1622,6 +1803,13 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/Id"
+                },
+                "examples": {
+                  "twoDishes": {
+                    "value": {
+                      "id": "a9"
+                    }
+                  }
                 }
               }
             }
@@ -1643,6 +1831,17 @@
             "application/json": {
               "schema": {
                 "$ref": "#/components/schemas/Address"
+              },
+              "examples": {
+                "twoDishes": {
+                  "value": {
+                    "city_id": "city7",
+                    "lat": 55.75,
+                    "lon": 37.61,
+                    "street": "Учебная, 7",
+                    "instruction": "позвонить в домофон"
+                  }
+                }
               }
             }
           }
@@ -1820,6 +2019,40 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/Quote"
+                },
+                "examples": {
+                  "withoutComment": {
+                    "value": {
+                      "quote_id": "q34",
+                      "food_minor": 89000,
+                      "delivery_minor": 9000,
+                      "packing_minor": 2000,
+                      "surge_minor": 0,
+                      "tip_minor": 5000,
+                      "discount_minor": 10000,
+                      "points_minor": 0,
+                      "total_minor": 95000,
+                      "currency": "RUB",
+                      "missing_minor": 0,
+                      "expires_at": "2026-12-25T10:05:00Z"
+                    }
+                  },
+                  "twoDishes": {
+                    "value": {
+                      "quote_id": "q73",
+                      "food_minor": 89000,
+                      "delivery_minor": 9000,
+                      "packing_minor": 2000,
+                      "surge_minor": 0,
+                      "tip_minor": 0,
+                      "discount_minor": 0,
+                      "points_minor": 0,
+                      "total_minor": 100000,
+                      "currency": "RUB",
+                      "missing_minor": 0,
+                      "expires_at": "2026-12-25T10:05:00Z"
+                    }
+                  }
                 }
               }
             }
@@ -1841,6 +2074,41 @@
             "application/json": {
               "schema": {
                 "$ref": "#/components/schemas/QuoteIn"
+              },
+              "examples": {
+                "withoutComment": {
+                  "value": {
+                    "restaurant_id": "r7",
+                    "address_id": "a9",
+                    "items": [
+                      {
+                        "dish_id": "d1",
+                        "qty": 2
+                      }
+                    ],
+                    "menu_version": 27,
+                    "promo": "LUNCH",
+                    "tip_minor": 5000
+                  }
+                },
+                "twoDishes": {
+                  "value": {
+                    "restaurant_id": "r7",
+                    "address_id": "a9",
+                    "items": [
+                      {
+                        "dish_id": "d5",
+                        "qty": 1,
+                        "kitchen_comment": "соус отдельно"
+                      },
+                      {
+                        "dish_id": "d9",
+                        "qty": 1
+                      }
+                    ],
+                    "menu_version": 27
+                  }
+                }
               }
             }
           }
@@ -1903,6 +2171,36 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/Order"
+                },
+                "examples": {
+                  "withoutComment": {
+                    "value": {
+                      "order_id": "o42",
+                      "version": 1,
+                      "stage": "PAYMENT_PENDING",
+                      "payment": "CHECKING",
+                      "total_minor": 95000,
+                      "currency": "RUB",
+                      "actions": [
+                        "REFRESH",
+                        "CANCEL"
+                      ],
+                      "attempt_id": "p4"
+                    }
+                  },
+                  "twoDishes": {
+                    "value": {
+                      "order_id": "o73",
+                      "version": 1,
+                      "stage": "WAIT_RESTAURANT",
+                      "payment": "CASH_DUE",
+                      "total_minor": 100000,
+                      "currency": "RUB",
+                      "actions": [
+                        "CANCEL"
+                      ]
+                    }
+                  }
                 }
               }
             }
@@ -1924,6 +2222,25 @@
             "application/json": {
               "schema": {
                 "$ref": "#/components/schemas/Create"
+              },
+              "examples": {
+                "withoutComment": {
+                  "value": {
+                    "quote_id": "q34",
+                    "method": "CARD",
+                    "policy": "ASK",
+                    "contact_id": "c5",
+                    "payment_token": "psp_demo_2"
+                  }
+                },
+                "twoDishes": {
+                  "value": {
+                    "quote_id": "q73",
+                    "method": "CASH",
+                    "policy": "ASK",
+                    "contact_id": "c5"
+                  }
+                }
               }
             }
           }
@@ -2006,6 +2323,118 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/Snapshot"
+                },
+                "examples": {
+                  "customer": {
+                    "value": {
+                      "role": "CUSTOMER",
+                      "restaurant_id": "r7",
+                      "order": {
+                        "order_id": "o73",
+                        "version": 9,
+                        "stage": "ACCEPTED",
+                        "payment": "CASH_DUE",
+                        "total_minor": 100000,
+                        "currency": "RUB",
+                        "actions": [
+                          "CANCEL"
+                        ],
+                        "assignment": "ASSIGNED",
+                        "accepted_at": "2026-12-25T10:01:00Z",
+                        "assigned_at": "2026-12-25T10:01:08.500Z"
+                      },
+                      "address": {
+                        "city_id": "city7",
+                        "lat": 55.75,
+                        "lon": 37.61,
+                        "street": "Учебная, 7",
+                        "instruction": "позвонить в домофон"
+                      },
+                      "lines": [
+                        {
+                          "dish_id": "d5",
+                          "qty": 1,
+                          "kitchen_comment": "соус отдельно",
+                          "line_no": 1,
+                          "name": "Курица гриль",
+                          "unit_minor": 60000,
+                          "discount_minor": 0
+                        },
+                        {
+                          "dish_id": "d9",
+                          "qty": 1,
+                          "line_no": 2,
+                          "name": "Овощной салат",
+                          "unit_minor": 29000,
+                          "discount_minor": 0
+                        }
+                      ]
+                    }
+                  },
+                  "restaurant": {
+                    "value": {
+                      "role": "RESTAURANT",
+                      "restaurant_id": "r7",
+                      "order": {
+                        "order_id": "o73",
+                        "version": 1,
+                        "stage": "WAIT_RESTAURANT",
+                        "payment": "CASH_DUE",
+                        "total_minor": 100000,
+                        "currency": "RUB",
+                        "actions": [
+                          "ACCEPT",
+                          "REJECT"
+                        ]
+                      },
+                      "lines": [
+                        {
+                          "dish_id": "d5",
+                          "qty": 1,
+                          "kitchen_comment": "соус отдельно",
+                          "line_no": 1,
+                          "name": "Курица гриль",
+                          "unit_minor": 60000,
+                          "discount_minor": 0
+                        },
+                        {
+                          "dish_id": "d9",
+                          "qty": 1,
+                          "line_no": 2,
+                          "name": "Овощной салат",
+                          "unit_minor": 29000,
+                          "discount_minor": 0
+                        }
+                      ]
+                    }
+                  },
+                  "courier": {
+                    "value": {
+                      "role": "COURIER",
+                      "restaurant_id": "r7",
+                      "order": {
+                        "order_id": "o73",
+                        "version": 9,
+                        "stage": "ACCEPTED",
+                        "payment": "CASH_DUE",
+                        "total_minor": 100000,
+                        "currency": "RUB",
+                        "actions": [
+                          "RELEASE"
+                        ],
+                        "assignment": "ASSIGNED",
+                        "accepted_at": "2026-12-25T10:01:00Z",
+                        "assigned_at": "2026-12-25T10:01:08.500Z"
+                      },
+                      "address": {
+                        "city_id": "city7",
+                        "lat": 55.75,
+                        "lon": 37.61,
+                        "street": "Учебная, 7",
+                        "instruction": "позвонить в домофон"
+                      }
+                    }
+                  }
                 }
               }
             }
@@ -2205,6 +2634,19 @@
             "application/json": {
               "schema": {
                 "$ref": "#/components/schemas/Callback"
+              },
+              "examples": {
+                "withoutComment": {
+                  "value": {
+                    "event_id": "e900",
+                    "provider_ref": "op17",
+                    "attempt_id": "p4",
+                    "amount_minor": 95000,
+                    "currency": "RUB",
+                    "status": "SUCCEEDED",
+                    "occurred_at": "2026-12-25T10:01:07Z"
+                  }
+                }
               }
             }
           }
@@ -2560,6 +3002,42 @@
                   "items": {
                     "$ref": "#/components/schemas/Offer"
                   }
+                },
+                "examples": {
+                  "a1": {
+                    "value": [
+                      {
+                        "offer_id": "a1",
+                        "order_id": "o73",
+                        "epoch": 1,
+                        "sent_at": "2026-12-25T10:01:02.800Z",
+                        "expires_at": "2026-12-25T10:01:10.800Z",
+                        "pickup_at": "2026-12-25T10:13:00Z",
+                        "restaurant_id": "r7",
+                        "pickup_lat": 55.76,
+                        "pickup_lon": 37.6,
+                        "dropoff_zone": "zone7",
+                        "duration_min": 20
+                      }
+                    ]
+                  },
+                  "b2": {
+                    "value": [
+                      {
+                        "offer_id": "b2",
+                        "order_id": "o73",
+                        "epoch": 2,
+                        "sent_at": "2026-12-25T10:01:05.300Z",
+                        "expires_at": "2026-12-25T10:01:13.300Z",
+                        "pickup_at": "2026-12-25T10:13:00Z",
+                        "restaurant_id": "r7",
+                        "pickup_lat": 55.76,
+                        "pickup_lon": 37.6,
+                        "dropoff_zone": "zone7",
+                        "duration_min": 20
+                      }
+                    ]
+                  }
                 }
               }
             }
@@ -2611,6 +3089,37 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/Order"
+                },
+                "examples": {
+                  "a1": {
+                    "value": {
+                      "order_id": "o73",
+                      "version": 6,
+                      "stage": "ACCEPTED",
+                      "payment": "CASH_DUE",
+                      "assignment": "SEARCHING",
+                      "total_minor": 100000,
+                      "currency": "RUB",
+                      "actions": [],
+                      "accepted_at": "2026-12-25T10:01:00Z"
+                    }
+                  },
+                  "b2": {
+                    "value": {
+                      "order_id": "o73",
+                      "version": 9,
+                      "stage": "ACCEPTED",
+                      "payment": "CASH_DUE",
+                      "assignment": "ASSIGNED",
+                      "total_minor": 100000,
+                      "currency": "RUB",
+                      "actions": [
+                        "RELEASE"
+                      ],
+                      "accepted_at": "2026-12-25T10:01:00Z",
+                      "assigned_at": "2026-12-25T10:01:08.500Z"
+                    }
+                  }
                 }
               }
             }
@@ -2632,6 +3141,20 @@
             "application/json": {
               "schema": {
                 "$ref": "#/components/schemas/Answer"
+              },
+              "examples": {
+                "a1": {
+                  "value": {
+                    "epoch": 1,
+                    "decision": "DECLINE"
+                  }
+                },
+                "b2": {
+                  "value": {
+                    "epoch": 2,
+                    "decision": "ACCEPT"
+                  }
+                }
               }
             }
           }

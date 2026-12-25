@@ -27,12 +27,11 @@
 <text x="1114" y="290.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Прогреть кэш и проверить p95, p99 и долю</text>
 <text x="1114" y="314.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ошибок. Не скрывать 429</text>
 <text x="65" y="391.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Доставка</text>
-<text x="293" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">План &lt;10 с, позиция &lt;1 с, точка</text>
-<text x="293" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">каждые 3–5 с</text>
-<text x="692" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Возраст последней позиции и честный</text>
-<text x="692" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ETA</text>
-<text x="1114" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">При росте ETA &gt;20% за 10 мин проверить парк,</text>
-<text x="1114" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">погоду и карты</text>
+<text x="293" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">CF-5 → CF-7 &lt;10 с, GPS &lt;1 с каждые</text>
+<text x="293" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">3–5 с</text>
+<text x="692" y="391.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Доля назначений &lt;10 с и возраст GPS</text>
+<text x="1114" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">При промахе проверить отказы и слоты. Рост</text>
+<text x="1114" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ETA &gt;20% за 10 мин — проверить карты</text>
 <rect x="52" y="429" width="1536" height="89" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
 <text x="65" y="480.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Бизнес</text>
 <text x="293" y="468.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Заказы в минуту, средний ETA и доля</text>
