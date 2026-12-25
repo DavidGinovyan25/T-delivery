@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Банк ответил после закрытия заказа</title><desc>EF-5.2 начинается на CF-4. Редирект из банка возвращает клиента в приложение. Факт оплаты устанавливает сервер.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">08</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    СБОЙ И ВОССТАНОВЛЕНИЕ   /   P03, P04</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Банк ответил после закрытия заказа</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">EF-5.2 начинается на CF-4. Редирект из банка возвращает клиента в приложение. Факт оплаты устанавливает сервер.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="213" width="396" height="146" rx="13" fill="#FFF7D6" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="230" width="5" height="112" rx="2" fill="#8C5800" stroke="none" stroke-width="1.5"/>
+<text x="75" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#8C5800">Клиент вернулся · CF-4</text>
+<text x="75" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Видит номер и «Проверяем оплату».</text>
+<text x="75" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Повторная оплата заблокирована.</text>
+<rect x="622" y="213" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="230" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Payments · CHECKING</text>
+<text x="645" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Подписанный webhook или запрос</text>
+<text x="645" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">статуса. Сверяем попытку, сумму и</text>
+<text x="645" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">валюту.</text>
+<rect x="1192" y="213" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="230" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">А · Продолжить заказ</text>
+<text x="1215" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PAID → WAIT_RESTAURANT. Одна</text>
+<text x="1215" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">карточка на кухне. Курьер</text>
+<text x="1215" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">подключится лишь на CF-5.</text>
+<line x1="452" y1="296" x2="617" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">проверить</text>
+<text x="534.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">attempt_id</text>
+<line x1="1022" y1="296" x2="1187" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">успех, заказ</text>
+<text x="1104.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">открыт</text>
+<rect x="52" y="423" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="440" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">Б · Новая попытка</text>
+<text x="75" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Только после DECLINED и проверки</text>
+<text x="75" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">часов работы. Иначе заказ</text>
+<text x="75" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">закрываем.</text>
+<rect x="622" y="423" width="396" height="146" rx="13" fill="#FFF7D6" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="440" width="5" height="112" rx="2" fill="#8C5800" stroke="none" stroke-width="1.5"/>
+<text x="645" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#8C5800">Результат ещё неясен</text>
+<text x="645" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Клиент может закрыть экран. Сверка</text>
+<text x="645" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">продолжается. Дубликат события не</text>
+<text x="645" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">меняет итог.</text>
+<rect x="1192" y="423" width="396" height="146" rx="13" fill="#FFF0E9" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="440" width="5" height="112" rx="2" fill="#B0422D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#B0422D">Срок заказа истёк</text>
+<text x="1215" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">CANCELLED. Отпускаем резервы,</text>
+<text x="1215" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">запрашиваем отмену операции у</text>
+<text x="1215" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PSP и сверяем до результата.</text>
+<line x1="617" y1="506" x2="452" y2="506" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="534.5" y="473.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">итоговый</text>
+<text x="534.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">отказ</text>
+<line x1="1022" y1="506" x2="1187" y2="506" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="1104.5" y="473.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">таймер</text>
+<text x="1104.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">10 минут¹</text>
+<rect x="52" y="633" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="650" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="75" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">В · Клиент получил возврат</text>
+<text x="75" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Отдельная запись REFUNDED.</text>
+<text x="75" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Оператор сверяет результат, заказ</text>
+<text x="75" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">остаётся закрытым.</text>
+<rect x="622" y="633" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="650" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">Задача возврата</text>
+<text x="645" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">REFUND_PENDING. Уникальный</text>
+<text x="645" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ключ попытки и причины. Повтор с</text>
+<text x="645" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">тем же refund_id.</text>
+<rect x="1192" y="633" width="396" height="146" rx="13" fill="#FFF0E9" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="650" width="5" height="112" rx="2" fill="#B0422D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#B0422D">Списание после отмены</text>
+<text x="1215" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Записываем поступление один раз.</text>
+<text x="1215" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Не вызываем ни ресторан, ни</text>
+<text x="1215" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">курьера.</text>
+<line x1="617" y1="716" x2="452" y2="716" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="534.5" y="683.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">итог</text>
+<text x="534.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">возврата</text>
+<line x1="1187" y1="716" x2="1022" y2="716" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="1104.5" y="683.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">полная</text>
+<text x="1104.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">сумма</text>
+<line x1="745" y1="362" x2="745" y2="419" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="757" y="396.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#B0422D">нет ответа</text>
+<line x1="1315" y1="572" x2="1315" y2="629" stroke="#B0422D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#aB0422D)"/>
+<text x="1327" y="606.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#B0422D">поздний успех</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Проверка · три повтора callback после отмены дают одно поступление, один полный возврат и ни одной заявки ресторану.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">А, Б и В — альтернативы EF-5.2. Пунктир — фоновая операция. ¹ 10 минут — допущение для закрытия заказа, проверка платежа продолжается.</text>
+</svg>

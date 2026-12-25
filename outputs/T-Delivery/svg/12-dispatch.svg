@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>От принятия рестораном до согласия курьера</title><desc>NFR1 · Назначение &lt; 10 с. Время от CF-5 до CF-7 по серверным записям. Пример с отказом A и согласием B, без замеров.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">12</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    КОМПОНЕНТ  3   /   P08, P09</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">От принятия рестораном до согласия курьера</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">NFR1 · Назначение &lt; 10 с. Время от CF-5 до CF-7 по серверным записям. Пример с отказом A и согласием B, без замеров.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="213" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="230" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">0 с · ACCEPTED</text>
+<text x="75" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">CF-5. Ресторан принял заказ и</text>
+<text x="75" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">указал время. Ядро пишет</text>
+<text x="75" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">accepted_at и задачу.</text>
+<rect x="622" y="213" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="230" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">2,5 с · PLANNED</text>
+<text x="645" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Список из геоиндекса с учётом пути</text>
+<text x="645" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">и готовности. В плане нет занятого</text>
+<text x="645" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">слота.</text>
+<rect x="1192" y="213" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="230" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">2,7 с · RESERVED</text>
+<text x="1215" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Атомарно удерживаем слот A. До</text>
+<text x="1215" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">публикации резерв живёт 1 с. Эпоха</text>
+<text x="1215" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">1.</text>
+<line x1="452" y1="296" x2="617" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">поиск и ETA</text>
+<text x="534.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">+2,5 с</text>
+<line x1="1022" y1="296" x2="1187" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">проверка A</text>
+<text x="1104.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">+0,2 с</text>
+<rect x="52" y="423" width="396" height="146" rx="13" fill="#FFF7D6" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="440" width="5" height="112" rx="2" fill="#8C5800" stroke="none" stroke-width="1.5"/>
+<text x="75" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#8C5800">5,2 с · RESERVED</text>
+<text x="75" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Заново проверяем B. Занимаем его</text>
+<text x="75" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">слот. Исходный таймер продолжает</text>
+<text x="75" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">идти.</text>
+<rect x="622" y="423" width="396" height="146" rx="13" fill="#FFF0E9" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="440" width="5" height="112" rx="2" fill="#B0422D" stroke="none" stroke-width="1.5"/>
+<text x="645" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#B0422D">4,8 с · DECLINE</text>
+<text x="645" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">A отказался. Сервер освободил его</text>
+<text x="645" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">слот и закрыл первую попытку.</text>
+<rect x="1192" y="423" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="440" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">2,8 с · OFFERED</text>
+<text x="1215" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Предложение A в GET /offers. От</text>
+<text x="1215" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">sent_at даём 8 с на ответ. Срок до</text>
+<text x="1215" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">10,8 с.</text>
+<line x1="617" y1="506" x2="452" y2="506" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="473.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">резерв B</text>
+<text x="534.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">+0,4 с</text>
+<line x1="1187" y1="506" x2="1022" y2="506" stroke="#B0422D" stroke-width="2.3" marker-end="url(#aB0422D)"/>
+<text x="1104.5" y="473.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">ответ A</text>
+<text x="1104.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#B0422D">+2,0 с</text>
+<rect x="52" y="633" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="650" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="75" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">5,3 с · OFFERED</text>
+<text x="75" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Публикуем предложение B со</text>
+<text x="75" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">временем выдачи. Эпоха 2. Срок до</text>
+<text x="75" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">13,3 с.</text>
+<rect x="622" y="633" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="650" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="645" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">8,5 с · ASSIGNED</text>
+<text x="645" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">CF-7. Согласие B прошло проверку</text>
+<text x="645" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">эпохи и срока. Записан assigned_at.</text>
+<rect x="1192" y="633" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="650" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">Что видят участники</text>
+<text x="1215" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Ресторан видит назначение. Клиент</text>
+<text x="1215" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">видит этап кухни и курьера. Карта</text>
+<text x="1215" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">только с CF-9.</text>
+<line x1="452" y1="716" x2="617" y2="716" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="683.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">ответ B</text>
+<text x="534.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">+3,2 с</text>
+<line x1="1022" y1="716" x2="1187" y2="716" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="683.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">сигнал</text>
+<text x="1104.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">участникам</text>
+<line x1="1315" y1="362" x2="1315" y2="419" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1327" y="396.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">отправка A  +0,1 с</text>
+<line x1="175" y1="572" x2="175" y2="629" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="187" y="606.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">отправка B  +0,1 с</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Итог · 8,5 с с быстрым отказом. Если A молчит 8 с, итог 14,5 с. Ожидание окна до 180 с даст 186 с. Оба исхода нарушают цель.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Читать по стрелкам от CF-5. Красным выделен отказ. Время ответа включает доставку, решение курьера, обратную сеть и запись на сервере.</text>
+</svg>

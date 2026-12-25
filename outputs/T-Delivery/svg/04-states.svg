@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Курьер назначен. Можно ли отменить?</title><desc>Да, пока ресторан не нажал «Начали готовить». Статус оплаты, решение о замене и движение курьера не подменяют этап кухни.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">04</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    СОСТОЯНИЯ</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Курьер назначен. Можно ли отменить?</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Да, пока ресторан не нажал «Начали готовить». Статус оплаты, решение о замене и движение курьера не подменяют этап кухни.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="213" width="396" height="146" rx="13" fill="#FFF7D6" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="230" width="5" height="112" rx="2" fill="#8C5800" stroke="none" stroke-width="1.5"/>
+<text x="75" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#8C5800">CF-4 · PAYMENT_PENDING</text>
+<text x="75" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Проверяем оплату. Клиент видит</text>
+<text x="75" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">номер, ресторан пока не получает</text>
+<text x="75" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">заказ.</text>
+<rect x="622" y="213" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="230" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">WAIT_RESTAURANT</text>
+<text x="645" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Заявка видна на кухне. При отказе</text>
+<text x="645" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">или таймауте — отмена и</text>
+<text x="645" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">компенсация.</text>
+<rect x="1192" y="213" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="230" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="250.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">CF-5 · ACCEPTED</text>
+<text x="1215" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Заказ принят. Запускаем подбор и</text>
+<text x="1215" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">показываем время. Бесплатная</text>
+<text x="1215" y="333.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">отмена доступна.</text>
+<line x1="452" y1="296" x2="617" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">успех PSP</text>
+<text x="534.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">или наличные¹</text>
+<line x1="1022" y1="296" x2="1187" y2="296" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="263.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">ACCEPT</text>
+<text x="1104.5" y="284.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">и prep_min</text>
+<rect x="52" y="423" width="396" height="146" rx="13" fill="#F1F4F8" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="440" width="5" height="112" rx="2" fill="#455C76" stroke="none" stroke-width="1.5"/>
+<text x="75" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#455C76">CF-7 · ASSIGNED</text>
+<text x="75" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Курьер принял задание и едет за</text>
+<text x="75" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">заказом. Этап кухни остаётся</text>
+<text x="75" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">прежним.</text>
+<rect x="622" y="423" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="440" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="645" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">CF-5 · SEARCHING</text>
+<text x="645" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PLANNED → RESERVED →</text>
+<text x="645" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">OFFERED. После отказа или</text>
+<text x="645" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">таймаута новая эпоха.</text>
+<rect x="1192" y="423" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="440" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="460.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">CF-6 · COOKING</text>
+<text x="1215" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Ресторан начал готовить. ASK</text>
+<text x="1215" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ставит готовку на паузу с</text>
+<text x="1215" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">сохранением этапа.</text>
+<line x1="617" y1="506" x2="452" y2="506" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="534.5" y="473.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">поиск</text>
+<text x="534.5" y="494.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#00776D">и согласие</text>
+<rect x="52" y="633" width="396" height="146" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="650" width="5" height="112" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="75" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">CF-11/12 · DELIVERED</text>
+<text x="75" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Вручён и оплачен. Если наличных</text>
+<text x="75" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ещё нет, сначала DELIVERED_DUE,</text>
+<text x="75" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">затем расчёт.</text>
+<rect x="622" y="633" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="623" y="650" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="645" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">CF-9/10 · PICKED_UP</text>
+<text x="645" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Курьер забрал. Клиенту доступны</text>
+<text x="645" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">карта и ETA. Прибытие → ARRIVED.</text>
+<rect x="1192" y="633" width="396" height="146" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="1193" y="650" width="5" height="112" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="1215" y="670.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">CF-8 · READY</text>
+<text x="1215" y="703.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Готов к выдаче. Ресторан отметил</text>
+<text x="1215" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">передачу. Переход ждёт</text>
+<text x="1215" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">подтверждения курьера.</text>
+<line x1="617" y1="716" x2="452" y2="716" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="534.5" y="683.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">вручение</text>
+<text x="534.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">и расчёт</text>
+<line x1="1187" y1="716" x2="1022" y2="716" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1104.5" y="683.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">код + забор</text>
+<text x="1104.5" y="704.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#425872">курьером</text>
+<line x1="1315" y1="362" x2="1315" y2="419" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1327" y="396.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">START</text>
+<line x1="1315" y1="572" x2="1315" y2="629" stroke="#425872" stroke-width="2.3" marker-end="url(#a425872)"/>
+<text x="1327" y="606.45" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="start" fill="#425872">READY</text>
+<line x1="1205" y1="362" x2="1205" y2="390" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" />
+<line x1="1205" y1="390" x2="825" y2="390" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" />
+<line x1="825" y1="390" x2="825" y2="420" stroke="#00776D" stroke-width="2.3" stroke-dasharray="7 6" marker-end="url(#a00776D)"/>
+<text x="1000" y="380.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00776D">Запуск подбора</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Гонка CF-6 и CF-7 безопасна. Бесплатную отмену закрывает только успешный START. Отмена отзывает все предложения.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">¹ При наличных начинаем сразу с WAIT_RESTAURANT. Верхняя и правая ветви — кухня, слева в центре — параллельное назначение. Внизу читать по стрелкам.</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Почему сохраняем модульное ядро</title><desc>ADR-001 · При 30 разработчиках заказ, промо, назначение и проводки проще согласовать в одной локальной транзакции.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">19</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    ВЫБОР ТЕХНОЛОГИЙ И ADR</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Почему сохраняем модульное ядро</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">ADR-001 · При 30 разработчиках заказ, промо, назначение и проводки проще согласовать в одной локальной транзакции.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="204" width="1536" height="45" rx="7" fill="#132943" stroke="none" stroke-width="1.5"/>
+<text x="65" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Граница</text>
+<text x="311" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Решение</text>
+<text x="645" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Почему подходит</text>
+<text x="1115" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Альтернатива и цена</text>
+<rect x="52" y="251" width="1536" height="89" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="302.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Ядро</text>
+<text x="311" y="302.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Django и PostgreSQL по рынку</text>
+<text x="645" y="290.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Один владелец, ограничения БД и пошаговый</text>
+<text x="645" y="314.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">переход</text>
+<text x="1115" y="290.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Один глобальный монолит связывает отказы и</text>
+<text x="1115" y="314.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">увеличивает путь запроса</text>
+<text x="65" y="391.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Домены</text>
+<text x="311" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Модули и отдельные горячие</text>
+<text x="311" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">пути</text>
+<text x="645" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Поиск и телеметрия растут независимо от</text>
+<text x="645" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">заказов</text>
+<text x="1115" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Сервис на каждую сущность потребует</text>
+<text x="1115" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">распределённых компенсаций</text>
+<rect x="52" y="429" width="1536" height="89" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="480.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Поиск</text>
+<text x="311" y="480.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">OpenSearch + Redis</text>
+<text x="645" y="480.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">География, текст и фильтры при 10 тыс. RPS</text>
+<text x="1115" y="468.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">PostgreSQL с PostGIS проще до</text>
+<text x="1115" y="492.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">подтверждённого предела нагрузки</text>
+<text x="65" y="569.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">События</text>
+<text x="311" y="569.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">RabbitMQ и outbox</text>
+<text x="645" y="557.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Повторы, маршрутизация по очередям,</text>
+<text x="645" y="581.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">индивидуальный ACK</text>
+<text x="1115" y="557.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Kafka для долгого replay. Прямая публикация</text>
+<text x="1115" y="581.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">может потеряться</text>
+<rect x="52" y="607" width="1536" height="89" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="658.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Геопозиции</text>
+<text x="311" y="658.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ASGI, WSS, Redis GEO</text>
+<text x="645" y="646.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Заменяем старую точку новой, быстро ищем</text>
+<text x="645" y="670.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">кандидатов</text>
+<text x="1115" y="646.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Опрос по HTTP добавляет задержку и пустой</text>
+<text x="1115" y="670.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">трафик</text>
+<text x="65" y="747.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Облако</text>
+<text x="311" y="747.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">L7 LB, WAF, контейнеры, CDN</text>
+<text x="645" y="735.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Балансировка готовых узлов, независимое</text>
+<text x="645" y="759.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">хранение фото</text>
+<text x="1115" y="735.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Собственный кластер повышает стоимость</text>
+<text x="1115" y="759.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">дежурств</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">ADR-002 · Outbox до публикации и inbox перед эффектом закрывают окно потери. Получатели обязаны выдерживать дубли.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Пересмотр — при подтверждённой перегрузке или независимом цикле релизов. Полные решения и последствия — раздел 09.</text>
+</svg>

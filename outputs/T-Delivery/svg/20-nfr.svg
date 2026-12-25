@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Что контролирует дежурный города</title><desc>Заказ находится по order_id и trace_id. Временные ряды строим по городу, методу оплаты и версии релиза, без адресов и телефонов.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">20</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    ЭКСПЛУАТАЦИЯ</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Что контролирует дежурный города</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Заказ находится по order_id и trace_id. Временные ряды строим по городу, методу оплаты и версии релиза, без адресов и телефонов.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="204" width="1536" height="45" rx="7" fill="#132943" stroke="none" stroke-width="1.5"/>
+<text x="65" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Контур</text>
+<text x="293" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Условие</text>
+<text x="692" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Что увидит участник</text>
+<text x="1114" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Действие и контроль</text>
+<rect x="52" y="251" width="1536" height="89" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="302.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Скорость</text>
+<text x="293" y="290.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Каталог &lt;500 мс, поиск &lt;300 мс,</text>
+<text x="293" y="314.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">checkout &lt;2 с</text>
+<text x="692" y="290.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Популярные рестораны при отказе</text>
+<text x="692" y="314.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">рекомендаций</text>
+<text x="1114" y="290.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Прогреть кэш и проверить p95, p99 и долю</text>
+<text x="1114" y="314.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ошибок. Не скрывать 429</text>
+<text x="65" y="391.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Доставка</text>
+<text x="293" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">CF-5 → CF-7 &lt;10 с, GPS &lt;1 с каждые</text>
+<text x="293" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">3–5 с</text>
+<text x="692" y="391.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Доля назначений &lt;10 с и возраст GPS</text>
+<text x="1114" y="379.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">При промахе проверить отказы и слоты. Рост</text>
+<text x="1114" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ETA &gt;20% за 10 мин — проверить карты</text>
+<rect x="52" y="429" width="1536" height="89" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="480.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Бизнес</text>
+<text x="293" y="468.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Заказы в минуту, средний ETA и доля</text>
+<text x="293" y="492.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">отмен</text>
+<text x="692" y="480.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Доступные окна до оплаты</text>
+<text x="1114" y="468.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Отмены &gt;2 медиан за 10 мин при ≥100 заказах</text>
+<text x="1114" y="492.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">→ оператор города</text>
+<text x="65" y="569.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Деньги</text>
+<text x="293" y="569.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Успех PSP, pending, возвраты, дубли</text>
+<text x="692" y="569.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Номер заказа и ход проверки</text>
+<text x="1114" y="557.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Любой дубль — остановить метод, сверить</text>
+<text x="1114" y="581.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">проводки. Без CVV и PAN</text>
+<rect x="52" y="607" width="1536" height="89" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="658.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Доступ</text>
+<text x="293" y="646.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">TLS, OTP, OAuth с PKCE, JWT, квоты и</text>
+<text x="293" y="670.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">роли</text>
+<text x="692" y="658.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Чужие заказы и адреса закрыты</text>
+<text x="1114" y="646.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Проверять доступ на каждом ID и WSS. Аудит,</text>
+<text x="1114" y="670.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">антифрод и отзыв сессии</text>
+<text x="65" y="747.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Данные</text>
+<text x="293" y="735.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Ключи и резервные копии по</text>
+<text x="293" y="759.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">разрешённым локациям</text>
+<text x="692" y="735.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Телефон и геопозиция доступны только</text>
+<text x="692" y="759.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">на срок задачи</text>
+<text x="1114" y="735.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Проверка 152-ФЗ, PDPL и местных правил до</text>
+<text x="1114" y="759.5" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">запуска. Тест потери зоны</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Доступность за год · 262,8 мин простоя платформы и не более 52 мин для платежей. Проверка резервов — восстановлением.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Пороги оповещений — начальные настройки. Для малой выборки используем синтетические заказы и проверки единичных нарушений.</text>
+</svg>

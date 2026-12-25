@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>От операций в секунду к мощности</title><desc>Предел роста 5 млн заказов в сутки. Размеры записей, число событий и коэффициенты резервирования — проверяемые допущения.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">21</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    РЕСУРСЫ</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">От операций в секунду к мощности</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Предел роста 5 млн заказов в сутки. Размеры записей, число событий и коэффициенты резервирования — проверяемые допущения.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="204" width="1536" height="45" rx="7" fill="#132943" stroke="none" stroke-width="1.5"/>
+<text x="65" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Что оцениваем</text>
+<text x="347" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Формула</text>
+<text x="869" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Результат</text>
+<text x="1166" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Решение</text>
+<rect x="52" y="251" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Заказы</text>
+<text x="347" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">5 млн × 8 кБ</text>
+<text x="869" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">40 ГБ/сутки</text>
+<text x="1166" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">90 дней горячих данных, затем архив</text>
+<text x="65" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Горячий диск</text>
+<text x="347" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">40 ГБ × 90 дней × 1,5 индексы × 3 копии</text>
+<text x="869" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">16,2 ТБ</text>
+<text x="1166" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">21,06 ТБ с запасом 30%</text>
+<rect x="52" y="383" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">GPS в архиве</text>
+<text x="347" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">50 000 / 30 с × 100 Б × 86 400 с</text>
+<text x="869" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">14,4 ГБ/сутки</text>
+<text x="1166" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Разреженный трек, 7 дней по допущению</text>
+<text x="65" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Сеть поиска</text>
+<text x="347" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">10 000 × 8 кБ × 8 бит</text>
+<text x="869" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">640 Мбит/с</text>
+<text x="1166" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Фото и CDN считаем отдельно</text>
+<rect x="52" y="515" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">GPS на входе</text>
+<text x="347" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">50 000 / 3 с × 300 Б</text>
+<text x="869" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">5 МБ/с</text>
+<text x="1166" y="543.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Последняя позиция вместо полной</text>
+<text x="1166" y="567.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">истории</text>
+<text x="65" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">RAM кэша</text>
+<text x="347" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">5,57 ГБ × 1,5 / 0,7 × 2 копии</text>
+<text x="869" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">23,9 ГБ</text>
+<text x="1166" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Локальный минимум по каждому рынку</text>
+<rect x="52" y="647" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">RAM сокетов</text>
+<text x="347" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">288 тыс. × 64 кБ × 1,5</text>
+<text x="869" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">27,7 ГБ</text>
+<text x="1166" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Масштабирование по числу подключений</text>
+<text x="65" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Буфер очередей</text>
+<text x="347" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">2 778/с × 600 Б × 600 с × 3 копии</text>
+<text x="869" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">3 ГБ на группу</text>
+<text x="1166" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">Три группы с запасом ×2 — 18 ГБ</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">После потери одной из трёх зон оставшиеся две должны выдержать нагрузку. Производительность узла проверяем на стенде.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Единицы десятичные. Расчёт сети и ёмкости по всем рынкам, без утверждения о фактически достигнутой производительности.</text>
+</svg>

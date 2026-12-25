@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Сколько запросов создаёт один заказ</title><desc>Заказы в секунду = D / 86 400. В обед и ужин берём ×4, при акции — ×100 от среднего. На каждый заказ приходится 15 поисков.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">02</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    НАГРУЗКА</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Сколько запросов создаёт один заказ</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">Заказы в секунду = D / 86 400. В обед и ужин берём ×4, при акции — ×100 от среднего. На каждый заказ приходится 15 поисков.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="210" width="755" height="405" rx="13" fill="#F2F6FB" stroke="none" stroke-width="1.5"/>
+<text x="76" y="254.75" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#132943">Заказы в обычный пик</text>
+<text x="781" y="253.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#425872">заказов/с</text>
+<line x1="196" y1="283" x2="196" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="196" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">0</text>
+<line x1="307" y1="283" x2="307" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="307" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">50</text>
+<line x1="417" y1="283" x2="417" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="417" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">100</text>
+<line x1="528" y1="283" x2="528" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="528" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">150</text>
+<line x1="638" y1="283" x2="638" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="638" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">200</text>
+<line x1="749" y1="283" x2="749" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="749" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">250</text>
+<text x="76" y="320.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132943">1,5 млн</text>
+<rect x="196" y="296" width="154" height="34" rx="5" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="360" y="319.65" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#132943">69,44</text>
+<text x="76" y="388.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132943">3 млн</text>
+<rect x="196" y="364" width="307" height="34" rx="5" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="513" y="387.65" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#132943">138,89</text>
+<text x="76" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132943">5 млн</text>
+<rect x="196" y="432" width="512" height="34" rx="5" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="696" y="455.65" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#FFFFFF">231,48</text>
+<rect x="833" y="210" width="755" height="405" rx="13" fill="#F2F6FB" stroke="none" stroke-width="1.5"/>
+<text x="857" y="254.75" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#132943">Поиск в пик и проверка NFR1</text>
+<text x="1562" y="253.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#425872">запросов/с</text>
+<line x1="977" y1="283" x2="977" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="977" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">0</text>
+<line x1="1088" y1="283" x2="1088" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="1088" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">2 000</text>
+<line x1="1198" y1="283" x2="1198" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="1198" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">4 000</text>
+<line x1="1309" y1="283" x2="1309" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="1309" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">6 000</text>
+<line x1="1419" y1="283" x2="1419" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="1419" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">8 000</text>
+<line x1="1530" y1="283" x2="1530" y2="553" stroke="#D6DFE8" stroke-width="1.3" />
+<text x="1530" y="582.95" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#425872">10 000</text>
+<text x="857" y="320.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132943">1,5 млн</text>
+<rect x="977" y="296" width="58" height="34" rx="5" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1045" y="319.65" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#132943">1042</text>
+<text x="857" y="388.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132943">3 млн</text>
+<rect x="977" y="364" width="115" height="34" rx="5" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1102" y="387.65" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#132943">2083</text>
+<text x="857" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132943">5 млн</text>
+<rect x="977" y="432" width="192" height="34" rx="5" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="1179" y="455.65" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#132943">3472</text>
+<text x="857" y="524.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#132943">Цель ТЗ</text>
+<rect x="977" y="500" width="553" height="34" rx="5" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="1518" y="523.65" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#132943">10 000</text>
+<rect x="52" y="639" width="500" height="141" rx="13" fill="#EEF5FF" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="656" width="5" height="107" rx="2" fill="#225CAB" stroke="none" stroke-width="1.5"/>
+<text x="75" y="676.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#225CAB">5 787 заказов/с</text>
+<text x="75" y="709.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">5 млн × 100 / 86 400. До оплаты проверяем</text>
+<text x="75" y="734.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">квоту кухни и доступные слоты.</text>
+<rect x="570" y="639" width="500" height="141" rx="13" fill="#E6F7F1" stroke="none" stroke-width="1.5"/>
+<rect x="571" y="656" width="5" height="107" rx="2" fill="#00776D" stroke="none" stroke-width="1.5"/>
+<text x="593" y="676.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D">86 806 поисков/с</text>
+<text x="593" y="709.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">5 787,04 × 15 при акции. Для ответа 8 кБ нужно</text>
+<text x="593" y="734.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">около 5,56 Гбит/с.</text>
+<rect x="1088" y="639" width="500" height="141" rx="13" fill="#FFF7D6" stroke="none" stroke-width="1.5"/>
+<rect x="1089" y="656" width="5" height="107" rx="2" fill="#8C5800" stroke="none" stroke-width="1.5"/>
+<text x="1111" y="676.05" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#8C5800">10 000–16 667 GPS/с</text>
+<text x="1111" y="709.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">50 тыс. в сети, период 5–3 с. Вход позиций</text>
+<text x="1111" y="734.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">масштабируем отдельно от заказов.</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Пик при 5 млн в сутки · при рейсе 12 мин на 50 тыс. курьеров приходится по 3,33 заказа. Максимум по ТЗ — три.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Горизонтальные шкалы различаются. Слева — заказы, справа — поисковые запросы. Подписи строк показывают число заказов в сутки.</text>
+</svg>

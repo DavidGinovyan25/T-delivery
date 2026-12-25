@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="960" viewBox="0 0 1640 960" role="img"><title>Что передаётся между участниками</title><desc>HTTPS /v1 · Bearer JWT и проверка прав на объект. Для изменяющих команд — Idempotency-Key. У PSP и GPS свои ключи.</desc><defs>
+<marker id="a132943" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#132943"/></marker>
+<marker id="a425872" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#425872"/></marker>
+<marker id="a225CAB" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#225CAB"/></marker>
+<marker id="a00776D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#00776D"/></marker>
+<marker id="aB0422D" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Z" fill="#B0422D"/></marker>
+</defs>
+<rect x="0" y="0" width="1640" height="960" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="36" width="48" height="32" rx="8" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="76" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#132943">18</text>
+<text x="116" y="58.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#425872">T-DELIVERY    /    КОНТРАКТЫ</text>
+<text x="1586" y="57.6" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" text-anchor="end" fill="#425872">SYSTEM DESIGN     •     Т-БАНК</text>
+<text x="52" y="124.05" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" text-anchor="start" fill="#132943">Что передаётся между участниками</text>
+<text x="54" y="161.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#425872">HTTPS /v1 · Bearer JWT и проверка прав на объект. Для изменяющих команд — Idempotency-Key. У PSP и GPS свои ключи.</text>
+<rect x="52" y="183" width="1536" height="2" rx="0" fill="#D6DFE8" stroke="none" stroke-width="1.5"/>
+<rect x="52" y="204" width="1536" height="45" rx="7" fill="#132943" stroke="none" stroke-width="1.5"/>
+<text x="65" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Кто</text>
+<text x="260" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Метод и маршрут</text>
+<text x="655" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Основной вход</text>
+<text x="1105" y="232.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#FFFFFF">Ответ и эффект</text>
+<rect x="52" y="251" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Клиент</text>
+<text x="260" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /addresses</text>
+<text x="655" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">точка, instruction для курьера</text>
+<text x="1105" y="291.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">201 · id адреса с инструкцией</text>
+<text x="65" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Клиент</text>
+<text x="260" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /quotes</text>
+<text x="655" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">address_id, items[].kitchen_comment, версия</text>
+<text x="1105" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · quote_id, цена, минимум и expires_at</text>
+<rect x="52" y="383" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Клиент</text>
+<text x="260" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /orders</text>
+<text x="655" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">quote_id, метод, правило замены, контакт</text>
+<text x="1105" y="423.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">202 · order_id, версия, этап и оплата</text>
+<text x="65" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">PSP</text>
+<text x="260" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /hooks/{provider}</text>
+<text x="655" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">подпись, event_id, attempt_id, сумма, итог</text>
+<text x="1105" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 после записи · одно поступление</text>
+<rect x="52" y="515" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Ресторан</text>
+<text x="260" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /orders/{id}/kitchen</text>
+<text x="655" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">version, действие, время приготовления</text>
+<text x="1105" y="555.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · новый этап и доступные команды</text>
+<text x="65" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Курьер</text>
+<text x="260" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /offers/{offer}/answer</text>
+<text x="655" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">epoch, ACCEPT или DECLINE</text>
+<text x="1105" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · назначение или повтор подбора</text>
+<rect x="52" y="647" width="1536" height="66" rx="3" fill="#F1F5FA" stroke="none" stroke-width="1.5"/>
+<text x="65" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Курьер</text>
+<text x="260" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">POST /orders/{id}/delivery</text>
+<text x="655" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">version, действие, код или сумма наличных</text>
+<text x="1105" y="687.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · этап, долг или закрытие</text>
+<text x="65" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#225CAB">Участник</text>
+<text x="260" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">GET /orders/{id}</text>
+<text x="655" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">ID заказа и авторизованная роль</text>
+<text x="1105" y="753.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#132943">200 · кухня видит строки, курьер — адрес</text>
+<rect x="52" y="807" width="1536" height="74" rx="14" fill="#142B46" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="829" width="7" height="30" rx="2" fill="#FFDA4A" stroke="none" stroke-width="1.5"/>
+<text x="99" y="851.7" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#FFFFFF">Одинаковый ключ и тело возвращают результат. Та же версия у двух разных команд — одна запись и 409 у проигравшей.</text>
+<text x="54" y="925.3" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#425872">Полный словарь и тела запросов — openapi.json. 409 — конфликт, 422 — неподходящий состав, 429 — лимит, 503 — временная недоступность.</text>
+</svg>

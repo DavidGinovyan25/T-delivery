@@ -1,0 +1,3628 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "T-Delivery • API заказа",
+    "version": "1.1.0",
+    "description": "Проект. ID и примеры синтетические. Все суммы целые в минимальных единицах валюты. У подписанного callback отдельная авторизация."
+  },
+  "servers": [
+    {
+      "url": "https://api.example.invalid/v1"
+    }
+  ],
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      },
+      "signature": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Signature"
+      }
+    },
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1
+          },
+          "retryable": {
+            "type": "boolean"
+          },
+          "trace_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "current_version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "order_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "code",
+          "message",
+          "retryable",
+          "trace_id"
+        ]
+      },
+      "Login": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "phone": {
+            "type": "string",
+            "minLength": 1
+          },
+          "country": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "phone",
+          "country"
+        ]
+      },
+      "Challenge": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "challenge_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "challenge_id",
+          "expires_at"
+        ]
+      },
+      "Verify": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "challenge_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "challenge_id",
+          "code"
+        ]
+      },
+      "Session": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "access_token": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "refresh_token": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contact_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "access_token",
+          "expires_at",
+          "refresh_token"
+        ]
+      },
+      "Address": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "city_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "street": {
+            "type": "string",
+            "minLength": 1
+          },
+          "landmark": {
+            "type": "string",
+            "minLength": 1
+          },
+          "instruction": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250,
+            "pattern": "\\S",
+            "description": "Инструкция по доставке для назначенного курьера. Не передаётся кухне."
+          }
+        },
+        "required": [
+          "city_id",
+          "lat",
+          "lon"
+        ]
+      },
+      "Id": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "Hit": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "eta_min": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "rating": {
+            "type": "number"
+          },
+          "price_from_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "dish_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "restaurant_id",
+          "name",
+          "eta_min",
+          "rating",
+          "price_from_minor"
+        ]
+      },
+      "Results": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Hit"
+            }
+          },
+          "next_cursor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "items",
+          "revision"
+        ]
+      },
+      "Dish": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "dish_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "available": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "allergens": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "photo_url": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "dish_id",
+          "name",
+          "unit_minor",
+          "available",
+          "description",
+          "allergens"
+        ]
+      },
+      "Menu": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "RUB",
+              "KZT",
+              "AED",
+              "TZS",
+              "LMB"
+            ]
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Dish"
+            }
+          }
+        },
+        "required": [
+          "restaurant_id",
+          "version",
+          "currency",
+          "items"
+        ]
+      },
+      "Line": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "dish_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "qty": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "kitchen_comment": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250,
+            "pattern": "\\S",
+            "description": "Просьба к кухне для одной позиции. Пропускается при отсутствии. Курьер её не получает."
+          }
+        },
+        "required": [
+          "dish_id",
+          "qty"
+        ],
+        "description": "Строка корзины. Порядок задаёт line_no с единицы. Не объединять позиции с разными просьбами."
+      },
+      "QuoteIn": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "address_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Line"
+            },
+            "minItems": 1
+          },
+          "menu_version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "promo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "points": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tip_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "desired_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "restaurant_id",
+          "address_id",
+          "items",
+          "menu_version"
+        ]
+      },
+      "Quote": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "quote_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "food_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "delivery_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "packing_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "surge_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tip_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "discount_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "points_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "total_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "RUB",
+              "KZT",
+              "AED",
+              "TZS",
+              "LMB"
+            ]
+          },
+          "missing_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "quote_id",
+          "food_minor",
+          "delivery_minor",
+          "packing_minor",
+          "surge_minor",
+          "tip_minor",
+          "discount_minor",
+          "points_minor",
+          "total_minor",
+          "currency",
+          "missing_minor",
+          "expires_at"
+        ]
+      },
+      "Create": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "quote_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Ссылка на неизменяемые строки с комментариями, цену и снимок адреса с инструкцией."
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "CARD",
+              "SBP",
+              "APPLE_PAY",
+              "GOOGLE_PAY",
+              "MPESA",
+              "CASH"
+            ]
+          },
+          "policy": {
+            "type": "string",
+            "enum": [
+              "REMOVE",
+              "AUTO",
+              "ASK"
+            ]
+          },
+          "contact_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "payment_token": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "quote_id",
+          "method",
+          "policy",
+          "contact_id"
+        ]
+      },
+      "Order": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "order_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "stage": {
+            "type": "string",
+            "enum": [
+              "PAYMENT_PENDING",
+              "WAIT_RESTAURANT",
+              "ACCEPTED",
+              "COOKING",
+              "READY",
+              "PICKED_UP",
+              "ARRIVED",
+              "DELIVERED_DUE",
+              "DELIVERED",
+              "CANCELLED"
+            ]
+          },
+          "payment": {
+            "type": "string",
+            "enum": [
+              "CHECKING",
+              "DECLINED",
+              "PAID",
+              "CASH_DUE",
+              "REFUND_PENDING",
+              "PARTIALLY_REFUNDED",
+              "REFUNDED"
+            ]
+          },
+          "assignment": {
+            "type": "string",
+            "enum": [
+              "SEARCHING",
+              "PLANNED",
+              "RESERVED",
+              "OFFERED",
+              "ASSIGNED",
+              "ON_ROUTE",
+              "RELEASED"
+            ],
+            "description": "PLANNED — список без брони, RESERVED — удержание слота, OFFERED — опубликовано предложение, ASSIGNED — согласие записано."
+          },
+          "change": {
+            "type": "string",
+            "enum": [
+              "WAIT_DECISION",
+              "WAIT_TOPUP",
+              "APPLIED",
+              "REMOVED"
+            ]
+          },
+          "total_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "RUB",
+              "KZT",
+              "AED",
+              "TZS",
+              "LMB"
+            ]
+          },
+          "actions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "attempt_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "next_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "eta_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "change_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "deadline": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "due_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "refund_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "accepted_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "CF-5, ресторан принял заказ"
+          },
+          "assigned_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "CF-7, записано согласие текущего курьера"
+          }
+        },
+        "required": [
+          "order_id",
+          "version",
+          "stage",
+          "payment",
+          "total_minor",
+          "currency",
+          "actions"
+        ]
+      },
+      "ReceiptLine": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "line_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "dish_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "qty": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "unit_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "discount_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "kitchen_comment": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 250,
+            "pattern": "\\S",
+            "description": "Просьба к кухне для одной позиции. Пропускается при отсутствии. Курьер её не получает."
+          }
+        },
+        "required": [
+          "line_no",
+          "dish_id",
+          "name",
+          "qty",
+          "unit_minor",
+          "discount_minor"
+        ]
+      },
+      "ChangeView": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "change_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "line_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "missing_qty": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "alternative": {
+            "$ref": "#/components/schemas/Substitute"
+          },
+          "delta_minor": {
+            "type": "integer"
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "WAIT_DECISION",
+              "WAIT_TOPUP",
+              "APPLIED",
+              "REMOVED"
+            ]
+          }
+        },
+        "required": [
+          "change_id",
+          "line_no",
+          "missing_qty",
+          "delta_minor",
+          "expires_at",
+          "state"
+        ]
+      },
+      "PublicPosition": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "seq": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "measured_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "stale": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "seq",
+          "measured_at",
+          "lat",
+          "lon",
+          "stale"
+        ]
+      },
+      "Snapshot": {
+        "description": "Сервер выбирает проекцию по роли и связи с заказом. У курьера доступ к этому снимку только от ASSIGNED до вручения или освобождения.",
+        "oneOf": [
+          {
+            "$ref": "#/components/schemas/CustomerSnapshot"
+          },
+          {
+            "$ref": "#/components/schemas/RestaurantSnapshot"
+          },
+          {
+            "$ref": "#/components/schemas/CourierSnapshot"
+          }
+        ]
+      },
+      "Retry": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "CARD",
+              "SBP",
+              "APPLE_PAY",
+              "GOOGLE_PAY",
+              "MPESA",
+              "CASH"
+            ]
+          },
+          "payment_token": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "version",
+          "method"
+        ]
+      },
+      "Callback": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "event_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provider_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "attempt_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "amount_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "RUB",
+              "KZT",
+              "AED",
+              "TZS",
+              "LMB"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "SUCCEEDED",
+              "DECLINED",
+              "REFUNDED"
+            ]
+          },
+          "occurred_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "refund_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "event_id",
+          "provider_ref",
+          "attempt_id",
+          "amount_minor",
+          "currency",
+          "status",
+          "occurred_at"
+        ]
+      },
+      "Ack": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "accepted": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "accepted"
+        ]
+      },
+      "Action": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "ACCEPT",
+              "REJECT",
+              "START",
+              "READY",
+              "HANDOVER"
+            ]
+          },
+          "prep_min": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "version",
+          "action"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "ACCEPT"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "prep_min"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "REJECT"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "reason"
+              ]
+            }
+          }
+        ]
+      },
+      "Stop": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "available": {
+            "type": "boolean"
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "revision",
+          "available"
+        ]
+      },
+      "Revision": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "revision"
+        ]
+      },
+      "MenuEdit": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "unit_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "allergens": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "version"
+        ],
+        "minProperties": 2
+      },
+      "Change": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "line_no": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "missing_qty": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "alternative": {
+            "$ref": "#/components/schemas/Substitute"
+          },
+          "ready_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "version",
+          "line_no",
+          "missing_qty",
+          "ready_at"
+        ]
+      },
+      "Decision": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "ACCEPT",
+              "REMOVE",
+              "CANCEL"
+            ]
+          },
+          "payment_token": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "version",
+          "decision"
+        ]
+      },
+      "Cancel": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "version",
+          "reason"
+        ]
+      },
+      "Offer": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "offer_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "order_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "epoch": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "pickup_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "sent_at": {
+            "type": "string",
+            "format": "date-time",
+            "description": "Время публикации предложения. Срок ответа отсчитывается с этого момента."
+          },
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pickup_lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "pickup_lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "dropoff_zone": {
+            "type": "string",
+            "minLength": 1
+          },
+          "duration_min": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "offer_id",
+          "order_id",
+          "epoch",
+          "expires_at",
+          "pickup_at",
+          "sent_at",
+          "restaurant_id",
+          "pickup_lat",
+          "pickup_lon",
+          "dropoff_zone",
+          "duration_min"
+        ],
+        "description": "Адрес ресторана и зона доставки без персональных данных клиента. В базовом режиме expires_at = sent_at + 8 с."
+      },
+      "Answer": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "epoch": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "ACCEPT",
+              "DECLINE"
+            ]
+          }
+        },
+        "required": [
+          "epoch",
+          "decision"
+        ]
+      },
+      "CourierAction": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "RELEASE",
+              "PICKUP",
+              "ARRIVE",
+              "HAND_OVER",
+              "COLLECT_CASH"
+            ]
+          },
+          "pickup_code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cash_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "version",
+          "action"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "PICKUP"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "pickup_code"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "COLLECT_CASH"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "cash_minor"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "RELEASE"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "reason"
+              ]
+            }
+          }
+        ]
+      },
+      "Position": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "session_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "seq": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "measured_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "lat": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "lon": {
+            "type": "number",
+            "minimum": -180,
+            "maximum": 180
+          },
+          "accuracy_m": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "session_id",
+          "seq",
+          "measured_at",
+          "lat",
+          "lon",
+          "accuracy_m"
+        ]
+      },
+      "PositionAck": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "accepted_seq": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "received_at": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "accepted_seq",
+          "received_at"
+        ]
+      },
+      "Review": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "rating": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "comment": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "rating"
+        ]
+      },
+      "Chat": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "client_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "text",
+          "client_id"
+        ]
+      },
+      "Ticket": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "ticket": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "session_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "ticket",
+          "expires_at"
+        ]
+      },
+      "Money": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "amount_minor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "currency": {
+            "type": "string",
+            "enum": [
+              "RUB",
+              "KZT",
+              "AED",
+              "TZS",
+              "LMB"
+            ]
+          }
+        },
+        "required": [
+          "amount_minor",
+          "currency"
+        ]
+      },
+      "Totals": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "completed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "cancelled": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "earnings": {
+            "$ref": "#/components/schemas/Money"
+          },
+          "next_payout": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "completed",
+          "cancelled",
+          "earnings"
+        ]
+      },
+      "Payout": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "statement_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "beneficiary_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "amount": {
+            "$ref": "#/components/schemas/Money"
+          }
+        },
+        "required": [
+          "statement_id",
+          "beneficiary_id",
+          "amount"
+        ]
+      },
+      "Refund": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "attempt_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "amount": {
+            "$ref": "#/components/schemas/Money"
+          }
+        },
+        "required": [
+          "attempt_id",
+          "reason_id",
+          "amount"
+        ]
+      },
+      "Operation": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "operation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "PENDING",
+              "SUCCEEDED",
+              "DECLINED"
+            ]
+          }
+        },
+        "required": [
+          "operation_id",
+          "status"
+        ]
+      },
+      "Wallet": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "available": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "reserved": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "referral_code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "offers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "available",
+          "reserved",
+          "offers"
+        ]
+      },
+      "Substitute": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "dish_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "qty": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "dish_id",
+          "qty"
+        ]
+      },
+      "CustomerSnapshot": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "order": {
+            "$ref": "#/components/schemas/Order"
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ReceiptLine"
+            }
+          },
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "address": {
+            "$ref": "#/components/schemas/Address"
+          },
+          "position": {
+            "$ref": "#/components/schemas/PublicPosition"
+          },
+          "proposed_change": {
+            "$ref": "#/components/schemas/ChangeView"
+          },
+          "refund_eta_days": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "role": {
+            "type": "string",
+            "const": "CUSTOMER"
+          }
+        },
+        "required": [
+          "role",
+          "order",
+          "restaurant_id",
+          "lines"
+        ]
+      },
+      "RestaurantSnapshot": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "order": {
+            "$ref": "#/components/schemas/Order"
+          },
+          "lines": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ReceiptLine"
+            }
+          },
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pickup_code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "proposed_change": {
+            "$ref": "#/components/schemas/ChangeView"
+          },
+          "role": {
+            "type": "string",
+            "const": "RESTAURANT"
+          }
+        },
+        "required": [
+          "role",
+          "order",
+          "restaurant_id",
+          "lines"
+        ]
+      },
+      "CourierSnapshot": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "order": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/Order"
+              },
+              {
+                "properties": {
+                  "assignment": {
+                    "enum": [
+                      "ASSIGNED",
+                      "ON_ROUTE"
+                    ]
+                  }
+                },
+                "required": [
+                  "assignment"
+                ]
+              }
+            ]
+          },
+          "restaurant_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pickup_code": {
+            "type": "string",
+            "minLength": 1
+          },
+          "address": {
+            "$ref": "#/components/schemas/Address"
+          },
+          "role": {
+            "type": "string",
+            "const": "COURIER"
+          }
+        },
+        "required": [
+          "role",
+          "order",
+          "restaurant_id",
+          "address"
+        ]
+      }
+    }
+  },
+  "paths": {
+    "/auth/otp": {
+      "post": {
+        "tags": [
+          "Вход"
+        ],
+        "operationId": "post_auth_otp",
+        "summary": "Запросить одноразовый код",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Запросить одноразовый код",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Challenge"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Login"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/auth/verify": {
+      "post": {
+        "tags": [
+          "Вход"
+        ],
+        "operationId": "post_auth_verify",
+        "summary": "Подтвердить код",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Подтвердить код",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Session"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Verify"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/addresses": {
+      "post": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "post_addresses",
+        "summary": "Сохранить точку и ориентир",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Сохранить точку и ориентир",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Id"
+                },
+                "examples": {
+                  "twoDishes": {
+                    "value": {
+                      "id": "a9"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Address"
+              },
+              "examples": {
+                "twoDishes": {
+                  "value": {
+                    "city_id": "city7",
+                    "lat": 55.75,
+                    "lon": 37.61,
+                    "street": "Учебная, 7",
+                    "instruction": "позвонить в домофон"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/search": {
+      "get": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "get_search",
+        "summary": "Каталог, фильтры и рекомендации",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "city_id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "in": "query",
+            "name": "address_id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "in": "query",
+            "name": "cuisine",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "in": "query",
+            "name": "rating_min",
+            "required": false,
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "in": "query",
+            "name": "eta_max",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          {
+            "in": "query",
+            "name": "price_max",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Каталог, фильтры и рекомендации",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Results"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/restaurants/{rid}/menu": {
+      "get": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "get_restaurants_rid_menu",
+        "summary": "Показать актуальное меню",
+        "parameters": [
+          {
+            "name": "rid",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Показать актуальное меню",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Menu"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/quotes": {
+      "post": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "post_quotes",
+        "summary": "Рассчитать корзину",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Рассчитать корзину",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Quote"
+                },
+                "examples": {
+                  "withoutComment": {
+                    "value": {
+                      "quote_id": "q34",
+                      "food_minor": 89000,
+                      "delivery_minor": 9000,
+                      "packing_minor": 2000,
+                      "surge_minor": 0,
+                      "tip_minor": 5000,
+                      "discount_minor": 10000,
+                      "points_minor": 0,
+                      "total_minor": 95000,
+                      "currency": "RUB",
+                      "missing_minor": 0,
+                      "expires_at": "2026-12-25T10:05:00Z"
+                    }
+                  },
+                  "twoDishes": {
+                    "value": {
+                      "quote_id": "q73",
+                      "food_minor": 89000,
+                      "delivery_minor": 9000,
+                      "packing_minor": 2000,
+                      "surge_minor": 0,
+                      "tip_minor": 0,
+                      "discount_minor": 0,
+                      "points_minor": 0,
+                      "total_minor": 100000,
+                      "currency": "RUB",
+                      "missing_minor": 0,
+                      "expires_at": "2026-12-25T10:05:00Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/QuoteIn"
+              },
+              "examples": {
+                "withoutComment": {
+                  "value": {
+                    "restaurant_id": "r7",
+                    "address_id": "a9",
+                    "items": [
+                      {
+                        "dish_id": "d1",
+                        "qty": 2
+                      }
+                    ],
+                    "menu_version": 27,
+                    "promo": "LUNCH",
+                    "tip_minor": 5000
+                  }
+                },
+                "twoDishes": {
+                  "value": {
+                    "restaurant_id": "r7",
+                    "address_id": "a9",
+                    "items": [
+                      {
+                        "dish_id": "d5",
+                        "qty": 1,
+                        "kitchen_comment": "соус отдельно"
+                      },
+                      {
+                        "dish_id": "d9",
+                        "qty": 1
+                      }
+                    ],
+                    "menu_version": 27
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/wallet": {
+      "get": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "get_wallet",
+        "summary": "Баллы и персональные предложения",
+        "responses": {
+          "200": {
+            "description": "Баллы и персональные предложения",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Wallet"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders": {
+      "post": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "post_orders",
+        "summary": "Создать заказ",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Создать заказ",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                },
+                "examples": {
+                  "withoutComment": {
+                    "value": {
+                      "order_id": "o42",
+                      "version": 1,
+                      "stage": "PAYMENT_PENDING",
+                      "payment": "CHECKING",
+                      "total_minor": 95000,
+                      "currency": "RUB",
+                      "actions": [
+                        "REFRESH",
+                        "CANCEL"
+                      ],
+                      "attempt_id": "p4"
+                    }
+                  },
+                  "twoDishes": {
+                    "value": {
+                      "order_id": "o73",
+                      "version": 1,
+                      "stage": "WAIT_RESTAURANT",
+                      "payment": "CASH_DUE",
+                      "total_minor": 100000,
+                      "currency": "RUB",
+                      "actions": [
+                        "CANCEL"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Create"
+              },
+              "examples": {
+                "withoutComment": {
+                  "value": {
+                    "quote_id": "q34",
+                    "method": "CARD",
+                    "policy": "ASK",
+                    "contact_id": "c5",
+                    "payment_token": "psp_demo_2"
+                  }
+                },
+                "twoDishes": {
+                  "value": {
+                    "quote_id": "q73",
+                    "method": "CASH",
+                    "policy": "ASK",
+                    "contact_id": "c5"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Участник"
+        ],
+        "operationId": "get_orders",
+        "summary": "История или активные заказы",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "active",
+            "required": false,
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "in": "query",
+            "name": "cursor",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "История или активные заказы",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Order"
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}": {
+      "get": {
+        "tags": [
+          "Участник"
+        ],
+        "operationId": "get_orders_id",
+        "summary": "Снимок по роли",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Снимок по роли",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Snapshot"
+                },
+                "examples": {
+                  "customer": {
+                    "value": {
+                      "role": "CUSTOMER",
+                      "restaurant_id": "r7",
+                      "order": {
+                        "order_id": "o73",
+                        "version": 9,
+                        "stage": "ACCEPTED",
+                        "payment": "CASH_DUE",
+                        "total_minor": 100000,
+                        "currency": "RUB",
+                        "actions": [
+                          "CANCEL"
+                        ],
+                        "assignment": "ASSIGNED",
+                        "accepted_at": "2026-12-25T10:01:00Z",
+                        "assigned_at": "2026-12-25T10:01:08.500Z"
+                      },
+                      "address": {
+                        "city_id": "city7",
+                        "lat": 55.75,
+                        "lon": 37.61,
+                        "street": "Учебная, 7",
+                        "instruction": "позвонить в домофон"
+                      },
+                      "lines": [
+                        {
+                          "dish_id": "d5",
+                          "qty": 1,
+                          "kitchen_comment": "соус отдельно",
+                          "line_no": 1,
+                          "name": "Курица гриль",
+                          "unit_minor": 60000,
+                          "discount_minor": 0
+                        },
+                        {
+                          "dish_id": "d9",
+                          "qty": 1,
+                          "line_no": 2,
+                          "name": "Овощной салат",
+                          "unit_minor": 29000,
+                          "discount_minor": 0
+                        }
+                      ]
+                    }
+                  },
+                  "restaurant": {
+                    "value": {
+                      "role": "RESTAURANT",
+                      "restaurant_id": "r7",
+                      "order": {
+                        "order_id": "o73",
+                        "version": 1,
+                        "stage": "WAIT_RESTAURANT",
+                        "payment": "CASH_DUE",
+                        "total_minor": 100000,
+                        "currency": "RUB",
+                        "actions": [
+                          "ACCEPT",
+                          "REJECT"
+                        ]
+                      },
+                      "lines": [
+                        {
+                          "dish_id": "d5",
+                          "qty": 1,
+                          "kitchen_comment": "соус отдельно",
+                          "line_no": 1,
+                          "name": "Курица гриль",
+                          "unit_minor": 60000,
+                          "discount_minor": 0
+                        },
+                        {
+                          "dish_id": "d9",
+                          "qty": 1,
+                          "line_no": 2,
+                          "name": "Овощной салат",
+                          "unit_minor": 29000,
+                          "discount_minor": 0
+                        }
+                      ]
+                    }
+                  },
+                  "courier": {
+                    "value": {
+                      "role": "COURIER",
+                      "restaurant_id": "r7",
+                      "order": {
+                        "order_id": "o73",
+                        "version": 9,
+                        "stage": "ACCEPTED",
+                        "payment": "CASH_DUE",
+                        "total_minor": 100000,
+                        "currency": "RUB",
+                        "actions": [
+                          "RELEASE"
+                        ],
+                        "assignment": "ASSIGNED",
+                        "accepted_at": "2026-12-25T10:01:00Z",
+                        "assigned_at": "2026-12-25T10:01:08.500Z"
+                      },
+                      "address": {
+                        "city_id": "city7",
+                        "lat": 55.75,
+                        "lon": 37.61,
+                        "street": "Учебная, 7",
+                        "instruction": "позвонить в домофон"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/cancel": {
+      "post": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "post_orders_id_cancel",
+        "summary": "Отменить до начала готовки",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Отменить до начала готовки",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Cancel"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/payments": {
+      "post": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "post_orders_id_payments",
+        "summary": "Следующая попытка после отказа",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Следующая попытка после отказа",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Retry"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/hooks/{provider}": {
+      "post": {
+        "tags": [
+          "PSP"
+        ],
+        "operationId": "post_hooks_provider",
+        "summary": "Подтвердить обработку уведомления",
+        "parameters": [
+          {
+            "name": "provider",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "X-Timestamp",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Подтвердить обработку уведомления",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Ack"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Callback"
+              },
+              "examples": {
+                "withoutComment": {
+                  "value": {
+                    "event_id": "e900",
+                    "provider_ref": "op17",
+                    "attempt_id": "p4",
+                    "amount_minor": 95000,
+                    "currency": "RUB",
+                    "status": "SUCCEEDED",
+                    "occurred_at": "2026-12-25T10:01:07Z"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/restaurants/{rid}/dishes/{dish}/availability": {
+      "post": {
+        "tags": [
+          "Ресторан"
+        ],
+        "operationId": "post_restaurants_rid_dishes_dish_availability",
+        "summary": "Изменить наличие",
+        "parameters": [
+          {
+            "name": "rid",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "name": "dish",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Изменить наличие",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Revision"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Stop"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/restaurants/{rid}/dishes/{dish}/edit": {
+      "post": {
+        "tags": [
+          "Ресторан"
+        ],
+        "operationId": "post_restaurants_rid_dishes_dish_edit",
+        "summary": "Обновить меню",
+        "parameters": [
+          {
+            "name": "rid",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "name": "dish",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Обновить меню",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Revision"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MenuEdit"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/kitchen": {
+      "post": {
+        "tags": [
+          "Ресторан"
+        ],
+        "operationId": "post_orders_id_kitchen",
+        "summary": "Изменить этап или отметить выдачу",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Изменить этап или отметить выдачу",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Action"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/changes": {
+      "post": {
+        "tags": [
+          "Ресторан"
+        ],
+        "operationId": "post_orders_id_changes",
+        "summary": "Зафиксировать недостачу",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Зафиксировать недостачу",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Change"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/changes/{cid}/decision": {
+      "post": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "post_orders_id_changes_cid_decision",
+        "summary": "Выбрать замену или удаление",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "name": "cid",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Выбрать замену или удаление",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Decision"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/offers": {
+      "get": {
+        "tags": [
+          "Курьер"
+        ],
+        "operationId": "get_offers",
+        "summary": "Текущие предложения",
+        "responses": {
+          "200": {
+            "description": "Текущие предложения",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Offer"
+                  }
+                },
+                "examples": {
+                  "a1": {
+                    "value": [
+                      {
+                        "offer_id": "a1",
+                        "order_id": "o73",
+                        "epoch": 1,
+                        "sent_at": "2026-12-25T10:01:02.800Z",
+                        "expires_at": "2026-12-25T10:01:10.800Z",
+                        "pickup_at": "2026-12-25T10:13:00Z",
+                        "restaurant_id": "r7",
+                        "pickup_lat": 55.76,
+                        "pickup_lon": 37.6,
+                        "dropoff_zone": "zone7",
+                        "duration_min": 20
+                      }
+                    ]
+                  },
+                  "b2": {
+                    "value": [
+                      {
+                        "offer_id": "b2",
+                        "order_id": "o73",
+                        "epoch": 2,
+                        "sent_at": "2026-12-25T10:01:05.300Z",
+                        "expires_at": "2026-12-25T10:01:13.300Z",
+                        "pickup_at": "2026-12-25T10:13:00Z",
+                        "restaurant_id": "r7",
+                        "pickup_lat": 55.76,
+                        "pickup_lon": 37.6,
+                        "dropoff_zone": "zone7",
+                        "duration_min": 20
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/offers/{offer}/answer": {
+      "post": {
+        "tags": [
+          "Курьер"
+        ],
+        "operationId": "post_offers_offer_answer",
+        "summary": "Ответить на предложение",
+        "parameters": [
+          {
+            "name": "offer",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Ответить на предложение",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                },
+                "examples": {
+                  "a1": {
+                    "value": {
+                      "order_id": "o73",
+                      "version": 6,
+                      "stage": "ACCEPTED",
+                      "payment": "CASH_DUE",
+                      "assignment": "SEARCHING",
+                      "total_minor": 100000,
+                      "currency": "RUB",
+                      "actions": [],
+                      "accepted_at": "2026-12-25T10:01:00Z"
+                    }
+                  },
+                  "b2": {
+                    "value": {
+                      "order_id": "o73",
+                      "version": 9,
+                      "stage": "ACCEPTED",
+                      "payment": "CASH_DUE",
+                      "assignment": "ASSIGNED",
+                      "total_minor": 100000,
+                      "currency": "RUB",
+                      "actions": [
+                        "RELEASE"
+                      ],
+                      "accepted_at": "2026-12-25T10:01:00Z",
+                      "assigned_at": "2026-12-25T10:01:08.500Z"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Answer"
+              },
+              "examples": {
+                "a1": {
+                  "value": {
+                    "epoch": 1,
+                    "decision": "DECLINE"
+                  }
+                },
+                "b2": {
+                  "value": {
+                    "epoch": 2,
+                    "decision": "ACCEPT"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/delivery": {
+      "post": {
+        "tags": [
+          "Курьер"
+        ],
+        "operationId": "post_orders_id_delivery",
+        "summary": "Отказ, забор, прибытие или вручение",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Отказ, забор, прибытие или вручение",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CourierAction"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/positions": {
+      "post": {
+        "tags": [
+          "Курьер"
+        ],
+        "operationId": "post_positions",
+        "summary": "Обновить позицию через HTTPS",
+        "responses": {
+          "202": {
+            "description": "Обновить позицию через HTTPS",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PositionAck"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Position"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/stream/tickets": {
+      "post": {
+        "tags": [
+          "Участник"
+        ],
+        "operationId": "post_stream_tickets",
+        "summary": "Открыть доступ к WSS",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Открыть доступ к WSS",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Ticket"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/messages": {
+      "post": {
+        "tags": [
+          "Участник"
+        ],
+        "operationId": "post_orders_id_messages",
+        "summary": "Отправить сообщение",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Отправить сообщение",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Id"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/orders/{id}/reviews": {
+      "post": {
+        "tags": [
+          "Клиент"
+        ],
+        "operationId": "post_orders_id_reviews",
+        "summary": "Оценить доставленный заказ",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          },
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Оценить доставленный заказ",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Id"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Review"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/reports/me": {
+      "get": {
+        "tags": [
+          "Партнёр"
+        ],
+        "operationId": "get_reports_me",
+        "summary": "Статистика и доход",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "from",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          },
+          {
+            "in": "query",
+            "name": "to",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date-time"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Статистика и доход",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Totals"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/internal/refunds": {
+      "post": {
+        "tags": [
+          "Расчёты"
+        ],
+        "operationId": "post_internal_refunds",
+        "summary": "Зарегистрировать возврат",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Зарегистрировать возврат",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Operation"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Refund"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/internal/payouts": {
+      "post": {
+        "tags": [
+          "Расчёты"
+        ],
+        "operationId": "post_internal_payouts",
+        "summary": "Запустить выплату по ведомости",
+        "parameters": [
+          {
+            "in": "header",
+            "name": "Idempotency-Key",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Запустить выплату по ведомости",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Operation"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Payout"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/internal/operations/{id}": {
+      "get": {
+        "tags": [
+          "Расчёты"
+        ],
+        "operationId": "get_internal_operations_id",
+        "summary": "Проверить операцию",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "in": "path"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Проверить операцию",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Operation"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Ошибка. Для 429 и 503 учитывайте Retry-After.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
